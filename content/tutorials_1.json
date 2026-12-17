@@ -1,0 +1,677 @@
+[
+  {
+    "slug": "kompos-sederhana",
+    "category": "organik",
+    "title": {
+      "id": "Kompos Sederhana di Rumah",
+      "en": "Simple Home Composting"
+    },
+    "summary": {
+      "id": "Ubah sisa dapur menjadi pupuk dalam 4–8 minggu dengan ember berlubang dan rutinitas mengaduk seminggu sekali.",
+      "en": "Turn kitchen scraps into compost in 4–8 weeks with a holed bucket and a weekly turning routine."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 25,
+    "tools": [
+      {
+        "id": "Ember atau wadah berlubang",
+        "en": "Bucket or container with holes"
+      },
+      {
+        "id": "Sarung tangan",
+        "en": "Gloves"
+      },
+      {
+        "id": "Sekop kecil",
+        "en": "Small shovel"
+      },
+      {
+        "id": "Botol semprot air",
+        "en": "Water spray bottle"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Sisa sayur dan buah",
+        "en": "Vegetable and fruit scraps"
+      },
+      {
+        "id": "Daun kering atau kardus tanpa tinta",
+        "en": "Dry leaves or unprinted cardboard"
+      },
+      {
+        "id": "Tanah atau kompos matang",
+        "en": "Soil or mature compost"
+      },
+      {
+        "id": "Sekam atau serutan kayu",
+        "en": "Rice husk or wood shavings"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Siapkan wadah",
+          "en": "Prepare the container"
+        },
+        "description": {
+          "id": "Beri lubang kecil di bagian bawah dan samping wadah agar udara masuk dan air berlebih bisa keluar. Letakkan wadah di tempat teduh, tidak terkena hujan langsung, dan beri alas agar lantai tetap bersih.",
+          "en": "Make small holes at the bottom and sides so air enters and excess water drains. Place the container in shade, away from direct rain, and put a tray underneath to keep the floor clean."
+        }
+      },
+      {
+        "title": {
+          "id": "Buat lapisan dasar",
+          "en": "Create the base layer"
+        },
+        "description": {
+          "id": "Isi dasar wadah dengan tanah atau kompos matang setebal sekitar lima sentimeter. Lapisan ini membantu menyerap kelembapan dan memasukkan mikroba pengurai sejak awal.",
+          "en": "Fill the bottom with about five centimetres of soil or mature compost. This layer absorbs moisture and introduces decomposing microbes from the start."
+        }
+      },
+      {
+        "title": {
+          "id": "Tambahkan bahan hijau dan cokelat",
+          "en": "Add greens and browns"
+        },
+        "description": {
+          "id": "Masukkan sisa sayur dan buah, lalu tutup dengan daun kering, sekam, atau potongan kardus. Ulangi lapisan hijau dan cokelat sampai wadah terisi sekitar tiga perempat. Keseimbangan cokelat lebih banyak mencegah bau.",
+          "en": "Add vegetable and fruit scraps, then cover with dry leaves, husk, or torn cardboard. Repeat green and brown layers until the container is about three-quarters full. More browns prevent smells."
+        }
+      },
+      {
+        "title": {
+          "id": "Jaga kelembapan",
+          "en": "Keep the moisture balanced"
+        },
+        "description": {
+          "id": "Semprotkan sedikit air jika campuran terlihat kering. Jika terlalu basah atau berbau, tambahkan bahan cokelat dan aduk. Kompos yang sehat terasa lembap seperti spons dan berbau tanah, bukan busuk.",
+          "en": "Spray a little water if the mix looks dry. If it is too wet or smelly, add browns and turn it. Healthy compost feels spongy and smells earthy, not rotten."
+        }
+      },
+      {
+        "title": {
+          "id": "Aduk seminggu sekali",
+          "en": "Turn it weekly"
+        },
+        "description": {
+          "id": "Aduk dari bawah ke atas dengan sekop agar udara masuk dan bahan tercampur. Lakukan seminggu sekali. Jika muncul belatung dalam jumlah banyak, tutup permukaan dengan bahan cokelat dan kurangi sisa makanan basah.",
+          "en": "Turn from bottom to top with a shovel so air enters and material mixes. Repeat weekly. If many maggots appear, cover the surface with browns and reduce wet food scraps."
+        }
+      },
+      {
+        "title": {
+          "id": "Panen kompos",
+          "en": "Harvest the compost"
+        },
+        "description": {
+          "id": "Setelah 4–8 minggu, kompos matang berwarna gelap, remah, dan tidak lagi berbentuk aslinya. Ayak bila ingin lebih halus, lalu campurkan dengan tanah tanam atau taburkan sebagai mulsa. Hentikan penambahan bahan baru dua minggu sebelum panen.",
+          "en": "After 4–8 weeks, mature compost is dark, crumbly, and no longer recognisable. Sieve it for a finer texture, then mix with potting soil or use as mulch. Stop adding new material two weeks before harvest."
+        }
+      }
+    ],
+    "keywords": [
+      "kompos",
+      "pupuk",
+      "sisa makanan",
+      "compost",
+      "fertiliser",
+      "food scraps"
+    ],
+    "points_reward": 20,
+    "source_name": "Waste4Change",
+    "source_url": "https://waste4change.com/id"
+  },
+  {
+    "slug": "eco-enzyme",
+    "category": "organik",
+    "title": {
+      "id": "Eco-Enzyme dari Sisa Buah",
+      "en": "Eco-Enzyme from Fruit Scraps"
+    },
+    "summary": {
+      "id": "Fermentasi kulit buah dengan gula dan air selama tiga bulan menghasilkan cairan pembersih serbaguna.",
+      "en": "Ferment fruit peels with sugar and water for three months to make a multi-purpose cleaning liquid."
+    },
+    "difficulty": "sedang",
+    "duration_minutes": 30,
+    "tools": [
+      {
+        "id": "Wadah plastik bertutup",
+        "en": "Plastic container with a lid"
+      },
+      {
+        "id": "Timbangan dapur",
+        "en": "Kitchen scale"
+      },
+      {
+        "id": "Corong",
+        "en": "Funnel"
+      },
+      {
+        "id": "Pisau",
+        "en": "Knife"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Kulit buah atau sayur",
+        "en": "Fruit or vegetable peels"
+      },
+      {
+        "id": "Gula merah atau gula pasir",
+        "en": "Brown or white sugar"
+      },
+      {
+        "id": "Air bersih",
+        "en": "Clean water"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Timbang bahan",
+          "en": "Weigh the ingredients"
+        },
+        "description": {
+          "id": "Gunakan perbandingan 3 bagian kulit buah, 1 bagian gula, dan 10 bagian air. Contohnya 300 gram kulit buah, 100 gram gula, dan 1 liter air. Timbang dengan timbangan dapur agar fermentasi seimbang.",
+          "en": "Use a ratio of 3 parts fruit peel, 1 part sugar, and 10 parts water. For example: 300 g peels, 100 g sugar, and 1 litre water. Weigh with a kitchen scale so fermentation stays balanced."
+        }
+      },
+      {
+        "title": {
+          "id": "Potong dan masukkan",
+          "en": "Chop and add"
+        },
+        "description": {
+          "id": "Potong kulit buah menjadi bagian kecil agar lebih cepat terfermentasi. Masukkan ke wadah plastik bersama gula dan air. Sisakan sekitar 20 persen ruang kosong karena gas akan terbentuk selama proses.",
+          "en": "Chop peels into small pieces so they ferment faster. Put them in a plastic container with sugar and water. Leave about 20 percent headspace because gas will form during the process."
+        }
+      },
+      {
+        "title": {
+          "id": "Tutup dan beri label",
+          "en": "Close and label"
+        },
+        "description": {
+          "id": "Tutup wadah dengan longgar atau gunakan tutup yang dilubangi kecil. Beri label tanggal mulai dan isi. Simpan di tempat sejuk dan gelap, jauh dari sinar matahari langsung.",
+          "en": "Close the container loosely or use a lid with a small hole. Label the start date and contents. Store in a cool, dark place away from direct sunlight."
+        }
+      },
+      {
+        "title": {
+          "id": "Lepaskan gas secara rutin",
+          "en": "Release gas regularly"
+        },
+        "description": {
+          "id": "Buka tutup sedikit setiap dua sampai tiga hari untuk melepas gas. Jangan mengocok wadah. Jika muncul lapisan putih tipis di permukaan, itu jamur yang umum; angkat bila lapisan menebal atau berbau busuk.",
+          "en": "Open the lid slightly every two to three days to release gas. Do not shake the container. A thin white layer on top is common mould; remove it if it gets thick or smells rotten."
+        }
+      },
+      {
+        "title": {
+          "id": "Fermentasi tiga bulan",
+          "en": "Ferment for three months"
+        },
+        "description": {
+          "id": "Biarkan selama sekitar tiga bulan. Cairan yang siap berwarna cokelat keemasan dan berbau asam segar, bukan busuk. Jika berbau tidak sedap, tambahkan gula secukupnya dan periksa apakah wadah terlalu panas.",
+          "en": "Leave it for about three months. Ready liquid is golden brown and smells pleasantly sour, not rotten. If it smells bad, add a little sugar and check whether the container is too warm."
+        }
+      },
+      {
+        "title": {
+          "id": "Saring dan pakai",
+          "en": "Strain and use"
+        },
+        "description": {
+          "id": "Saring cairan dan simpan dalam botol plastik berlabel. Encerkan sekitar 1 bagian eco-enzyme dengan 100 bagian air untuk membersihkan lantai, atau 1:500 untuk menyiram tanaman. Jangan diminum dan jauhkan dari anak-anak.",
+          "en": "Strain the liquid and store it in a labelled plastic bottle. Dilute about 1 part eco-enzyme with 100 parts water for floors, or 1:500 for plants. Do not drink it and keep it away from children."
+        }
+      }
+    ],
+    "keywords": [
+      "eco-enzyme",
+      "fermentasi",
+      "kulit buah",
+      "cleaning",
+      "compost",
+      "fermentation"
+    ],
+    "points_reward": 25,
+    "source_name": "Waste4Change",
+    "source_url": "https://waste4change.com/id"
+  },
+  {
+    "slug": "vas-botol-kaca",
+    "category": "anorganik_guna_ulang",
+    "title": {
+      "id": "Vas Bunga dari Botol Kaca",
+      "en": "Flower Vase from a Glass Bottle"
+    },
+    "summary": {
+      "id": "Botol kaca bekas bisa jadi vas minimalis dengan lilitan tali rami. Tidak perlu memotong kaca.",
+      "en": "A used glass bottle can become a minimalist vase with a jute wrap. No glass cutting required."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 15,
+    "tools": [
+      {
+        "id": "Botol kaca bekas",
+        "en": "Used glass bottle"
+      },
+      {
+        "id": "Gunting",
+        "en": "Scissors"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Tali rami atau pita",
+        "en": "Jute string or ribbon"
+      },
+      {
+        "id": "Lem tembak",
+        "en": "Hot glue"
+      },
+      {
+        "id": "Bunga segar atau kering",
+        "en": "Fresh or dried flowers"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Bersihkan botol",
+          "en": "Clean the bottle"
+        },
+        "description": {
+          "id": "Rendam botol dalam air hangat dan sabun untuk melepas label dan sisa isi. Gunakan sikat botol jika perlu, lalu bilas dan keringkan sepenuhnya. Periksa apakah ada retak tajam di bibir botol.",
+          "en": "Soak the bottle in warm soapy water to remove labels and residue. Use a bottle brush if needed, then rinse and dry completely. Check the rim for sharp cracks."
+        }
+      },
+      {
+        "title": {
+          "id": "Lilitkan tali",
+          "en": "Wrap the string"
+        },
+        "description": {
+          "id": "Mulai dari bagian bawah atau tengah botol. Lilitkan tali rapat sambil sesekali memberi titik lem agar tidak bergeser. Biarkan bagian leher botol tetap terlihat agar bentuknya tetap ringan.",
+          "en": "Start at the bottom or middle of the bottle. Wrap the string tightly, adding a small dot of glue occasionally so it does not slip. Leave the neck visible to keep the shape light."
+        }
+      },
+      {
+        "title": {
+          "id": "Rapikan ujung tali",
+          "en": "Finish the ends"
+        },
+        "description": {
+          "id": "Potong ujung tali dan rekatkan dengan lem tembak. Tekan beberapa detik sampai kering. Jika ingin hasil lebih rapi, sembunyikan ujung tali di bawah lilitan terakhir.",
+          "en": "Cut the end of the string and secure it with hot glue. Hold for a few seconds until dry. For a neater finish, tuck the end under the last wrap."
+        }
+      },
+      {
+        "title": {
+          "id": "Isi dengan air dan bunga",
+          "en": "Add water and flowers"
+        },
+        "description": {
+          "id": "Isi botol sekitar sepertiga dengan air bersih. Potong tangkai bunga secara miring agar penyerapan air lebih baik, lalu atur tinggi bunga sesuai bentuk vas. Ganti air setiap dua hari.",
+          "en": "Fill the bottle about one-third with clean water. Cut flower stems at an angle for better water uptake, then arrange the height to suit the vase. Change the water every two days."
+        }
+      },
+      {
+        "title": {
+          "id": "Letakkan dengan aman",
+          "en": "Place it safely"
+        },
+        "description": {
+          "id": "Letakkan vas di permukaan datar dan jauh dari tepi meja. Karena berbahan kaca, vas bisa pecah jika jatuh. Untuk rumah dengan anak kecil atau hewan peliharaan, pilih tempat yang tidak mudah tersenggol.",
+          "en": "Place the vase on a flat surface away from table edges. Being glass, it can break if dropped. In homes with small children or pets, choose a spot that is not easily knocked over."
+        }
+      }
+    ],
+    "keywords": [
+      "vas",
+      "botol kaca",
+      "upcycle",
+      "reuse",
+      "vase",
+      "glass bottle",
+      "decor"
+    ],
+    "points_reward": 15,
+    "source_name": "Waste4Change",
+    "source_url": "https://waste4change.com/id"
+  },
+  {
+    "slug": "tempat-pensil-kaleng",
+    "category": "anorganik_guna_ulang",
+    "title": {
+      "id": "Tempat Pensil dari Kaleng Bekas",
+      "en": "Pencil Holder from a Used Can"
+    },
+    "summary": {
+      "id": "Kaleng bekas yang sudah dibersihkan bisa menjadi tempat pensil dengan lapisan kain dan tutup pelindung bibir kaleng.",
+      "en": "A cleaned used can becomes a pencil holder with a fabric wrap and a protective rim cover."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 20,
+    "tools": [
+      {
+        "id": "Kaleng bekas",
+        "en": "Used can"
+      },
+      {
+        "id": "Amplas halus",
+        "en": "Fine sandpaper"
+      },
+      {
+        "id": "Gunting",
+        "en": "Scissors"
+      },
+      {
+        "id": "Lem tembak",
+        "en": "Hot glue"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Kain perca atau kertas tebal",
+        "en": "Fabric scrap or thick paper"
+      },
+      {
+        "id": "Pita atau tali",
+        "en": "Ribbon or string"
+      },
+      {
+        "id": "Cat akrilik (opsional)",
+        "en": "Acrylic paint (optional)"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Bersihkan kaleng",
+          "en": "Clean the can"
+        },
+        "description": {
+          "id": "Buka label dan cuci kaleng dengan air sabun. Keringkan sepenuhnya. Untuk bekas makanan, pastikan tidak ada sisa yang tertinggal di dasar atau lipatan.",
+          "en": "Remove the label and wash the can with soapy water. Dry it completely. For food cans, make sure no residue remains at the bottom or in the seams."
+        }
+      },
+      {
+        "title": {
+          "id": "Ampelas bibir kaleng",
+          "en": "Sand the rim"
+        },
+        "description": {
+          "id": "Ampelas bibir kaleng bagian atas dengan amplas halus agar tidak ada bagian yang tajam. Jika ingin mengecat, beri lapisan cat akrilik tipis dan biarkan kering sebelum dilapisi kain.",
+          "en": "Sand the top rim with fine sandpaper so no sharp edges remain. If painting, apply a thin coat of acrylic paint and let it dry before wrapping."
+        }
+      },
+      {
+        "title": {
+          "id": "Potong kain",
+          "en": "Cut the fabric"
+        },
+        "description": {
+          "id": "Ukur tinggi dan keliling kaleng, lalu potong kain dengan tambahan sekitar dua sentimeter pada setiap sisi. Kain katun atau kanvas lebih mudah direkatkan dan tahan lama.",
+          "en": "Measure the can's height and circumference, then cut fabric with about two centimetres extra on each side. Cotton or canvas is easier to glue and lasts longer."
+        }
+      },
+      {
+        "title": {
+          "id": "Rekatkan kain",
+          "en": "Attach the fabric"
+        },
+        "description": {
+          "id": "Oleskan lem tembak sedikit demi sedikit pada badan kaleng, lalu tempelkan kain sambil ditekan. Mulai dari satu sisi dan putar perlahan agar tidak ada gelembung. Lipat kain bagian atas ke dalam bibir kaleng.",
+          "en": "Apply hot glue little by little to the can body, then press the fabric on. Start at one side and rotate slowly to avoid bubbles. Fold the top edge inside the rim."
+        }
+      },
+      {
+        "title": {
+          "id": "Beri sentuhan akhir",
+          "en": "Add the finishing touch"
+        },
+        "description": {
+          "id": "Tempelkan pita atau tali di bagian atas dan bawah sebagai penguat sekaligus hiasan. Biarkan lem benar-benar dingin sebelum dipakai. Isi dengan pensil, pulpen, atau kuas.",
+          "en": "Glue ribbon or string around the top and bottom for reinforcement and decoration. Let the glue cool completely before use. Fill with pencils, pens, or brushes."
+        }
+      }
+    ],
+    "keywords": [
+      "kaleng",
+      "tempat pensil",
+      "upcycle",
+      "pencil holder",
+      "can",
+      "reuse"
+    ],
+    "points_reward": 15,
+    "source_name": "Waste4Change",
+    "source_url": "https://waste4change.com/id"
+  },
+  {
+    "slug": "pot-botol-plastik",
+    "category": "anorganik_daur_ulang",
+    "title": {
+      "id": "Pot Tanaman dari Botol Plastik",
+      "en": "Plant Pot from a Plastic Bottle"
+    },
+    "summary": {
+      "id": "Botol plastik ukuran besar bisa menjadi pot gantung atau pot meja dengan lubang drainase yang benar.",
+      "en": "A large plastic bottle can become a hanging or table pot with proper drainage holes."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 25,
+    "tools": [
+      {
+        "id": "Botol plastik 1,5–2 liter",
+        "en": "1.5–2 litre plastic bottle"
+      },
+      {
+        "id": "Cutter atau gunting",
+        "en": "Cutter or scissors"
+      },
+      {
+        "id": "Paku atau solder",
+        "en": "Nail or soldering iron"
+      },
+      {
+        "id": "Tali gantung",
+        "en": "Hanging string"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Tanah tanam",
+        "en": "Potting soil"
+      },
+      {
+        "id": "Batu kecil atau kerikil",
+        "en": "Small stones or gravel"
+      },
+      {
+        "id": "Bibit tanaman kecil",
+        "en": "Small seedling"
+      },
+      {
+        "id": "Cat akrilik (opsional)",
+        "en": "Acrylic paint (optional)"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Bersihkan dan potong botol",
+          "en": "Clean and cut the bottle"
+        },
+        "description": {
+          "id": "Cuci botol dan lepaskan label serta tutupnya. Potong bagian atas atau tengah botol sesuai bentuk pot yang diinginkan. Gunakan gunting agar tepi potongan lebih rata dan aman.",
+          "en": "Wash the bottle and remove the label and cap. Cut the top or middle according to the pot shape you want. Use scissors for a flatter, safer edge."
+        }
+      },
+      {
+        "title": {
+          "id": "Buat lubang drainase",
+          "en": "Make drainage holes"
+        },
+        "description": {
+          "id": "Panaskan paku dan buat beberapa lubang di bagian bawah botol. Lubang ini penting agar air tidak menggenang dan akar tidak membusuk. Jangan membuat lubang terlalu besar hingga tanah ikut keluar.",
+          "en": "Heat a nail and make several holes in the bottom. These holes stop water from pooling and roots from rotting. Do not make them so large that soil falls out."
+        }
+      },
+      {
+        "title": {
+          "id": "Rapikan tepi potongan",
+          "en": "Smooth the cut edge"
+        },
+        "description": {
+          "id": "Ampelas atau balikkan tepi potongan ke dalam agar tidak tajam. Jika ingin pot digantung, buat dua lubang kecil di sisi yang berlawanan dan ikat tali dengan simpul kuat.",
+          "en": "Sand or fold the cut edge inward so it is not sharp. For a hanging pot, make two small holes on opposite sides and tie the string with a strong knot."
+        }
+      },
+      {
+        "title": {
+          "id": "Isi media tanam",
+          "en": "Fill with growing medium"
+        },
+        "description": {
+          "id": "Letakkan batu kecil di dasar untuk membantu drainase, lalu isi dengan tanah tanam hingga sekitar dua sentimeter dari bibir pot. Padatkan perlahan tanpa menekan terlalu keras.",
+          "en": "Place small stones at the bottom to help drainage, then fill with potting soil to about two centimetres below the rim. Firm it gently without pressing too hard."
+        }
+      },
+      {
+        "title": {
+          "id": "Tanam dan rawat",
+          "en": "Plant and care"
+        },
+        "description": {
+          "id": "Buat lubang tanam, masukkan bibit, dan tutup akarnya dengan tanah. Siram secukupnya sampai air keluar dari lubang drainase. Letakkan di tempat dengan cahaya sesuai kebutuhan tanaman.",
+          "en": "Make a planting hole, place the seedling, and cover the roots with soil. Water until it drains from the bottom holes. Place it where the plant gets the light it needs."
+        }
+      }
+    ],
+    "keywords": [
+      "pot",
+      "botol plastik",
+      "hidroponik",
+      "plant pot",
+      "plastic bottle",
+      "upcycle"
+    ],
+    "points_reward": 20,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "tempat-pensil-botol",
+    "category": "anorganik_daur_ulang",
+    "title": {
+      "id": "Tempat Pensil dari Botol Plastik",
+      "en": "Pencil Holder from a Plastic Bottle"
+    },
+    "summary": {
+      "id": "Potongan botol plastik yang dilapisi kain bisa menjadi tempat pensil ringan dan tahan air.",
+      "en": "A cut plastic bottle wrapped in fabric makes a light, water-resistant pencil holder."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 15,
+    "tools": [
+      {
+        "id": "Botol plastik bekas",
+        "en": "Used plastic bottle"
+      },
+      {
+        "id": "Gunting",
+        "en": "Scissors"
+      },
+      {
+        "id": "Lem tembak",
+        "en": "Hot glue"
+      },
+      {
+        "id": "Amplas halus",
+        "en": "Fine sandpaper"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Kain perca",
+        "en": "Fabric scrap"
+      },
+      {
+        "id": "Pita atau renda",
+        "en": "Ribbon or lace"
+      },
+      {
+        "id": "Kancing bekas (opsional)",
+        "en": "Used buttons (optional)"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Potong botol",
+          "en": "Cut the bottle"
+        },
+        "description": {
+          "id": "Cuci botol dan keringkan. Potong bagian atas botol sehingga tersisa wadah setinggi sekitar 10–12 sentimeter. Gunakan gunting dan potong perlahan agar garisnya rata.",
+          "en": "Wash and dry the bottle. Cut off the top so the remaining holder is about 10–12 centimetres tall. Use scissors and cut slowly for a straight line."
+        }
+      },
+      {
+        "title": {
+          "id": "Haluskan tepi",
+          "en": "Smooth the edge"
+        },
+        "description": {
+          "id": "Ampelas tepi potongan agar tidak tajam. Jika ingin hasil lebih rapi, lipat tepi botol ke dalam dengan bantuan panas rendah, tetapi jangan sampai meleleh berlebihan.",
+          "en": "Sand the cut edge so it is not sharp. For a neater finish, fold the edge inward with low heat, but do not let it melt excessively."
+        }
+      },
+      {
+        "title": {
+          "id": "Bungkus dengan kain",
+          "en": "Wrap with fabric"
+        },
+        "description": {
+          "id": "Ukur tinggi dan keliling botol, lalu potong kain sesuai ukuran dengan tambahan satu sentimeter. Rekatkan kain pada badan botol menggunakan lem tembak sedikit demi sedikit sambil ditekan.",
+          "en": "Measure the height and circumference, then cut fabric with one centimetre extra. Glue the fabric to the bottle little by little, pressing as you go."
+        }
+      },
+      {
+        "title": {
+          "id": "Tambahkan hiasan",
+          "en": "Add decoration"
+        },
+        "description": {
+          "id": "Tempelkan pita di bagian atas untuk menutupi tepi kain. Tambahkan kancing atau renda jika suka. Biarkan lem dingin dan kering sebelum dipakai.",
+          "en": "Glue ribbon around the top to cover the fabric edge. Add buttons or lace if you like. Let the glue cool and dry before use."
+        }
+      },
+      {
+        "title": {
+          "id": "Isi dan letakkan",
+          "en": "Fill and place"
+        },
+        "description": {
+          "id": "Isi dengan pensil, pulpen, atau alat tulis lain. Letakkan di meja belajar atau kantor. Karena berbahan plastik, hindari menaruhnya dekat sumber panas.",
+          "en": "Fill with pencils, pens, or other stationery. Place it on a study or office desk. Being plastic, keep it away from heat sources."
+        }
+      }
+    ],
+    "keywords": [
+      "tempat pensil",
+      "botol plastik",
+      "upcycle",
+      "pencil holder",
+      "plastic bottle",
+      "reuse"
+    ],
+    "points_reward": 15,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  }
+]

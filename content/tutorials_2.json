@@ -1,0 +1,435 @@
+[
+  {
+    "slug": "kotak-baterai-bekas",
+    "category": "b3",
+    "title": {
+      "id": "Kotak Khusus Baterai Bekas",
+      "en": "Dedicated Used-Battery Box"
+    },
+    "summary": {
+      "id": "Buat wadah kecil berlabel untuk menyimpan baterai bekas dengan terminal tertutup sebelum disetorkan.",
+      "en": "Make a small labelled box to store used batteries with covered terminals before drop-off."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 10,
+    "tools": [
+      {
+        "id": "Kotak plastik atau kardus kecil",
+        "en": "Small plastic or cardboard box"
+      },
+      {
+        "id": "Gunting",
+        "en": "Scissors"
+      },
+      {
+        "id": "Selotip bening",
+        "en": "Clear tape"
+      },
+      {
+        "id": "Spidol permanen",
+        "en": "Permanent marker"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Kantong plastik kecil",
+        "en": "Small plastic bags"
+      },
+      {
+        "id": "Tisu atau kertas",
+        "en": "Tissue or paper"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Pilih wadah",
+          "en": "Choose a container"
+        },
+        "description": {
+          "id": "Gunakan kotak plastik atau kardus kecil yang kering dan bertutup. Pastikan ukurannya cukup untuk menampung baterai selama beberapa bulan, tetapi tidak terlalu besar sehingga mudah terselip.",
+          "en": "Use a small dry plastic or cardboard box with a lid. Make sure it holds several months of batteries without being so large that it gets misplaced."
+        }
+      },
+      {
+        "title": {
+          "id": "Beri lapisan dan label",
+          "en": "Add a liner and label"
+        },
+        "description": {
+          "id": "Letakkan tisu atau kertas di dasar untuk menyerap kebocoran kecil. Tulis 'BATERAI BEKAS' dan tanggal mulai pengumpulan di bagian luar kotak dengan spidol permanen.",
+          "en": "Place tissue or paper at the bottom to absorb small leaks. Write 'USED BATTERIES' and the start date on the outside with a permanent marker."
+        }
+      },
+      {
+        "title": {
+          "id": "Tutup terminal",
+          "en": "Cover the terminals"
+        },
+        "description": {
+          "id": "Tempel selotip bening pada kedua terminal setiap baterai, atau masukkan baterai ke kantong plastik kecil secara terpisah. Langkah ini mencegah korsleting antarbaterai.",
+          "en": "Put clear tape over both terminals of each battery, or place each battery in its own small plastic bag. This prevents short circuits between batteries."
+        }
+      },
+      {
+        "title": {
+          "id": "Simpan di tempat aman",
+          "en": "Store safely"
+        },
+        "description": {
+          "id": "Letakkan kotak di tempat sejuk dan kering, jauh dari sumber panas, makanan, dan jangkauan anak-anak. Jangan menaruhnya di dapur dekat kompor atau di bawah sinar matahari langsung.",
+          "en": "Place the box somewhere cool and dry, away from heat, food, and children. Do not keep it in a kitchen near the stove or in direct sunlight."
+        }
+      },
+      {
+        "title": {
+          "id": "Setorkan secara berkala",
+          "en": "Drop it off regularly"
+        },
+        "description": {
+          "id": "Saat kotak penuh atau setelah tiga bulan, bawa baterai ke toko elektronik, bank sampah, atau drop point B3 terdekat. Jangan menyimpannya bertahun-tahun di rumah.",
+          "en": "When the box is full or after three months, take the batteries to an electronics shop, waste bank, or nearby hazardous waste drop point. Do not keep them at home for years."
+        }
+      }
+    ],
+    "keywords": [
+      "baterai",
+      "B3",
+      "storage",
+      "battery box",
+      "hazardous waste",
+      "drop point"
+    ],
+    "points_reward": 15,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "drop-point-b3",
+    "category": "b3",
+    "title": {
+      "id": "Menyerahkan Limbah B3 ke Drop Point",
+      "en": "Taking Hazardous Waste to a Drop Point"
+    },
+    "summary": {
+      "id": "Siapkan limbah B3 rumah tangga, cek jenis yang diterima, dan serahkan ke fasilitas yang tepat dengan aman.",
+      "en": "Prepare household hazardous waste, check accepted types, and hand it over to the right facility safely."
+    },
+    "difficulty": "sedang",
+    "duration_minutes": 40,
+    "tools": [
+      {
+        "id": "Sarung tangan",
+        "en": "Gloves"
+      },
+      {
+        "id": "Wadah kedap",
+        "en": "Sealed container"
+      },
+      {
+        "id": "Masker",
+        "en": "Mask"
+      },
+      {
+        "id": "Tas atau kotak pengangkut",
+        "en": "Carry bag or box"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Baterai bekas",
+        "en": "Used batteries"
+      },
+      {
+        "id": "Lampu bekas",
+        "en": "Used lamps"
+      },
+      {
+        "id": "Obat kedaluwarsa",
+        "en": "Expired medicines"
+      },
+      {
+        "id": "Kaleng cat atau pelarut",
+        "en": "Paint cans or solvents"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Kelompokkan jenis limbah",
+          "en": "Group the waste types"
+        },
+        "description": {
+          "id": "Pisahkan baterai, lampu, obat, dan bahan kimia. Jangan mencampur cairan yang berbeda dalam satu wadah. Baca label untuk memastikan tidak ada bahan yang bereaksi berbahaya.",
+          "en": "Separate batteries, lamps, medicines, and chemicals. Do not mix different liquids in one container. Read labels to ensure no materials react dangerously."
+        }
+      },
+      {
+        "title": {
+          "id": "Kemas dengan aman",
+          "en": "Pack safely"
+        },
+        "description": {
+          "id": "Tutup rapat wadah cairan dan bungkus dengan kantong plastik. Tempel selotip pada terminal baterai. Untuk lampu, bungkus dengan kertas atau kardus agar tidak pecah saat diangkut.",
+          "en": "Seal liquid containers tightly and bag them. Tape battery terminals. Wrap lamps in paper or cardboard so they do not break in transit."
+        }
+      },
+      {
+        "title": {
+          "id": "Cek drop point terdekat",
+          "en": "Check the nearest drop point"
+        },
+        "description": {
+          "id": "Hubungi dinas lingkungan hidup setempat atau bank sampah untuk lokasi, jam buka, dan jenis limbah yang diterima. Tidak semua drop point menerima semua jenis B3.",
+          "en": "Contact the local environmental agency or waste bank for the location, opening hours, and accepted waste types. Not every drop point accepts every kind of hazardous waste."
+        }
+      },
+      {
+        "title": {
+          "id": "Bawa dengan aman",
+          "en": "Transport safely"
+        },
+        "description": {
+          "id": "Letakkan wadah di kotak atau tas yang stabil, bukan di bagasi terbuka. Jangan menaruhnya di dekat makanan atau minuman. Gunakan sarung tangan saat menyerahkan wadah yang mungkin bocor.",
+          "en": "Place containers in a stable box or bag, not an open trunk. Keep them away from food and drink. Wear gloves when handing over a container that may leak."
+        }
+      },
+      {
+        "title": {
+          "id": "Serahkan dan catat",
+          "en": "Hand over and record"
+        },
+        "description": {
+          "id": "Ikuti petunjuk petugas. Jika memungkinkan, minta tanda terima atau catat tanggal setor. Foto jadwal berikutnya agar limbah tidak menumpuk di rumah.",
+          "en": "Follow the staff instructions. If possible, ask for a receipt or note the drop-off date. Photograph the next schedule so waste does not pile up at home."
+        }
+      }
+    ],
+    "keywords": [
+      "B3",
+      "drop point",
+      "hazardous waste",
+      "battery",
+      "medicine",
+      "paint"
+    ],
+    "points_reward": 25,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "pilah-residu-rumah",
+    "category": "residu",
+    "title": {
+      "id": "Pilah Residu di Rumah",
+      "en": "Sorting Residue at Home"
+    },
+    "summary": {
+      "id": "Pisahkan residu dari organik dan bahan daur ulang, lalu kelola residu dengan aman sesuai jadwal setempat.",
+      "en": "Separate residue from organics and recyclables, then handle it safely according to local schedules."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 20,
+    "tools": [
+      {
+        "id": "Tempat sampah tertutup",
+        "en": "Lidded bin"
+      },
+      {
+        "id": "Kantong sampah",
+        "en": "Bin bags"
+      },
+      {
+        "id": "Sarung tangan",
+        "en": "Gloves"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Tempat sampah organik",
+        "en": "Organic bin"
+      },
+      {
+        "id": "Wadah daur ulang",
+        "en": "Recycling container"
+      },
+      {
+        "id": "Label",
+        "en": "Labels"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Siapkan tiga wadah",
+          "en": "Set up three containers"
+        },
+        "description": {
+          "id": "Siapkan wadah organik, daur ulang, dan residu. Beri label gambar atau warna berbeda agar semua anggota rumah mudah membedakannya. Tempat residu sebaiknya bertutup.",
+          "en": "Set up organic, recycling, and residue bins. Use picture or colour labels so everyone at home can tell them apart. The residue bin should have a lid."
+        }
+      },
+      {
+        "title": {
+          "id": "Kenali residu",
+          "en": "Identify residue"
+        },
+        "description": {
+          "id": "Masukkan tisu bekas, puntung rokok, popok, pembalut, sachet multilayer, styrofoam, dan pecahan keramik ke residu. Jangan mencampur B3 atau baterai ke wadah ini.",
+          "en": "Put used tissues, cigarette butts, nappies, sanitary pads, multilayer sachets, styrofoam, and broken ceramics into residue. Do not mix hazardous waste or batteries here."
+        }
+      },
+      {
+        "title": {
+          "id": "Bungkus dengan rapi",
+          "en": "Bag it neatly"
+        },
+        "description": {
+          "id": "Gunakan kantong tertutup untuk residu agar tidak berserakan dan tidak menarik hewan. Pisahkan sampah tajam dalam wadah keras berlabel 'TAJAM'.",
+          "en": "Use closed bags for residue so it does not scatter or attract animals. Put sharps in a rigid container labelled 'SHARP'."
+        }
+      },
+      {
+        "title": {
+          "id": "Ikuti jadwal angkut",
+          "en": "Follow the collection schedule"
+        },
+        "description": {
+          "id": "Letakkan residu sesuai jadwal RT/RW atau dinas lingkungan hidup. Jangan membakar residu di halaman. Jika ada layanan pemilahan, ikuti aturan yang berlaku.",
+          "en": "Put residue out according to the neighbourhood or environmental agency schedule. Do not burn residue in the yard. Follow local sorting rules where services exist."
+        }
+      },
+      {
+        "title": {
+          "id": "Evaluasi seminggu sekali",
+          "en": "Review weekly"
+        },
+        "description": {
+          "id": "Lihat isi wadah residu seminggu sekali. Catat tiga barang yang paling sering muncul, lalu cari alternatif yang bisa dikurangi atau diganti. Perubahan kecil yang rutin lebih mudah dipertahankan.",
+          "en": "Check the residue bin weekly. Note the three most common items, then look for alternatives that can be reduced or replaced. Small regular changes are easier to maintain."
+        }
+      }
+    ],
+    "keywords": [
+      "residu",
+      "pilah sampah",
+      "zero waste",
+      "residual waste",
+      "sorting",
+      "reduce"
+    ],
+    "points_reward": 15,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "bungkus-sampah-tajam",
+    "category": "residu",
+    "title": {
+      "id": "Bungkus Sampah Tajam dengan Aman",
+      "en": "Packaging Sharp Waste Safely"
+    },
+    "summary": {
+      "id": "Lindungi petugas sampah dari jarum, silet, dan pecahan kaca dengan wadah keras berlabel.",
+      "en": "Protect waste collectors from needles, blades, and broken glass with a rigid, labelled container."
+    },
+    "difficulty": "mudah",
+    "duration_minutes": 10,
+    "tools": [
+      {
+        "id": "Botol plastik keras",
+        "en": "Rigid plastic bottle"
+      },
+      {
+        "id": "Sarung tangan",
+        "en": "Gloves"
+      },
+      {
+        "id": "Selotip",
+        "en": "Tape"
+      },
+      {
+        "id": "Spidol",
+        "en": "Marker"
+      }
+    ],
+    "materials": [
+      {
+        "id": "Jarum atau silet bekas",
+        "en": "Used needles or blades"
+      },
+      {
+        "id": "Pecahan kaca",
+        "en": "Broken glass"
+      },
+      {
+        "id": "Kertas tebal",
+        "en": "Thick paper"
+      }
+    ],
+    "steps": [
+      {
+        "title": {
+          "id": "Pilih wadah yang kuat",
+          "en": "Choose a strong container"
+        },
+        "description": {
+          "id": "Gunakan botol plastik keras atau wadah logam bekas yang bertutup. Jangan memakai kantong plastik biasa karena mudah sobek dan melukai petugas.",
+          "en": "Use a rigid plastic bottle or a lidded metal container. Do not use ordinary plastic bags: they tear easily and can injure collectors."
+        }
+      },
+      {
+        "title": {
+          "id": "Masukkan benda tajam dengan hati-hati",
+          "en": "Place sharps carefully"
+        },
+        "description": {
+          "id": "Kenakan sarung tangan. Masukkan jarum atau pecahan kaca satu per satu, jangan sampai menonjol melewati bibir wadah. Untuk pecahan besar, bungkus dulu dengan kertas tebal.",
+          "en": "Wear gloves. Put needles or broken glass in one at a time, without letting them stick out above the rim. Wrap large pieces in thick paper first."
+        }
+      },
+      {
+        "title": {
+          "id": "Tutup dan beri label",
+          "en": "Close and label"
+        },
+        "description": {
+          "id": "Tutup wadah rapat dan beri selotip pada bagian tutup. Tulis 'TAJAM' atau 'SHARP' dengan spidol di sisi yang terlihat. Label membantu petugas memisahkan wadah saat pengangkutan.",
+          "en": "Close the container tightly and tape the lid. Write 'SHARP' on a visible side with a marker. The label helps collectors separate the container during handling."
+        }
+      },
+      {
+        "title": {
+          "id": "Buang sesuai aturan setempat",
+          "en": "Dispose according to local rules"
+        },
+        "description": {
+          "id": "Letakkan wadah di tempat residu yang ditentukan, bukan di tempat sampah daur ulang. Jika ada layanan khusus limbah medis rumah tangga, serahkan ke fasilitas tersebut.",
+          "en": "Place the container in the designated residue area, not in recycling. If a household medical waste service exists, hand it to that facility instead."
+        }
+      },
+      {
+        "title": {
+          "id": "Cuci tangan",
+          "en": "Wash your hands"
+        },
+        "description": {
+          "id": "Setelah selesai, lepaskan sarung tangan dan cuci tangan dengan sabun. Bersihkan permukaan yang terkena benda tajam dengan hati-hati.",
+          "en": "After finishing, remove your gloves and wash your hands with soap. Carefully clean any surface touched by sharps."
+        }
+      }
+    ],
+    "keywords": [
+      "sampah tajam",
+      "jarum",
+      "kaca",
+      "safety",
+      "sharp waste",
+      "needle",
+      "glass"
+    ],
+    "points_reward": 15,
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  }
+]

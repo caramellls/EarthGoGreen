@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+server/.venv/
+server/*.db
+server/data/
+.pytest_cache/
+.ruff_cache/
+.env
+server/.env
+
+# Flutter
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/.packages
+app/pubspec.lock.bak
+app/android/.gradle/
+app/android/.kotlin/
+app/android/app/.cxx/
+app/android/local.properties
+app/ios/Pods/
+app/ios/.symlinks/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+*.apk
+*.aab
+*.ipa
+*.log
+
+# Android signing (jangan pernah di-commit)
+app/android/key.properties
+app/android/keystore/
+*.jks
+*.keystore
+
+# Private keys & secrets
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local scratch
+.tmp-uipro/
+# Salinan backup dari VPS
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Data runtime server
+server/uploads/
+server/avatars/
+server/help/
+
+
+# Workspace tooling / scratch databases
+/.opencode/
+/*.db
+
+
+# Raw datasets (unduh ulang dengan scripts/fetch_raw_data.py)
+data/raw/
+data/*.zip
+

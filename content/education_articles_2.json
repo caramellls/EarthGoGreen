@@ -1,0 +1,395 @@
+[
+  {
+    "slug": "apa-itu-limbah-b3",
+    "category": "b3",
+    "title": {
+      "id": "Apa Itu Limbah B3 dan Kenapa Berbahaya?",
+      "en": "What Is Hazardous Waste and Why Is It Dangerous?"
+    },
+    "summary": {
+      "id": "B3 adalah singkatan dari bahan berbahaya dan beracun. Limbah B3 rumah tangga tidak boleh dicampur dengan sampah biasa.",
+      "en": "B3 stands for hazardous and toxic materials. Household hazardous waste must never be mixed with ordinary rubbish."
+    },
+    "body": [
+      {
+        "heading": {
+          "id": "Contoh limbah B3 di rumah",
+          "en": "Hazardous waste at home"
+        },
+        "paragraphs": [
+          {
+            "id": "Banyak benda sehari-hari mengandung B3 dalam jumlah kecil: baterai, lampu neon dan lampu LED tertentu, termometer merkuri, kaleng cat, pelarut, pestisida, obat kedaluwarsa, serta perangkat elektronik bekas. Oli bekas dari kendaraan juga termasuk limbah B3.",
+            "en": "Many everyday items contain small amounts of hazardous material: batteries, fluorescent and some LED lamps, mercury thermometers, paint cans, solvents, pesticides, expired medicines, and old electronics. Used motor oil is hazardous waste too."
+          },
+          {
+            "id": "Bahayanya muncul ketika zat tersebut bocor, terbakar, atau masuk ke air dan tanah. Logam berat seperti merkuri dan kadmium dapat terakumulasi pada makhluk hidup. Baterai yang dipanaskan atau dipendam bisa pecah dan melepaskan bahan kimia.",
+            "en": "The danger appears when these substances leak, burn, or enter water and soil. Heavy metals such as mercury and cadmium can accumulate in living things. Batteries that are heated or buried can rupture and release chemicals."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Simpan B3 terpisah dari makanan, minuman, dan jangkauan anak-anak.",
+            "en": "Keep hazardous items away from food, drink, and children."
+          },
+          {
+            "id": "Jangan membakar, memecah, atau membuang B3 ke saluran air.",
+            "en": "Never burn, break, or pour hazardous waste into drains."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Cara mengenali dan menyimpan",
+          "en": "Identify and store safely"
+        },
+        "paragraphs": [
+          {
+            "id": "Perhatikan simbol pada kemasan: tengkorak, api, korosif, atau tanda pencemaran lingkungan. Simpan wadah dalam keadaan tertutup rapat dan berlabel. Tempatkan di rak yang stabil, jauh dari sumber panas, dan di wadah kedua agar kebocoran tidak menyebar.",
+            "en": "Look for packaging symbols: skull, flame, corrosive, or environmental hazard. Keep containers tightly closed and labelled. Place them on a stable shelf away from heat, inside a secondary container so leaks do not spread."
+          },
+          {
+            "id": "Jangan mencampur cairan B3 yang berbeda, karena reaksi kimia bisa menghasilkan gas atau panas. Untuk obat kedaluwarsa, pertahankan dalam kemasan asli dan jangan dibuang ke toilet, kecuali diinstruksikan oleh fasilitas kesehatan.",
+            "en": "Do not mix different hazardous liquids: chemical reactions can produce gas or heat. For expired medicine, keep it in its original packaging and do not flush it, unless a health facility instructs otherwise."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Catat tanggal mulai menyimpan agar tidak menumpuk terlalu lama.",
+            "en": "Write down the storage start date so items do not pile up for years."
+          },
+          {
+            "id": "Gunakan sarung tangan saat menangani wadah yang bocor.",
+            "en": "Wear gloves when handling a leaking container."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Menyetorkan ke tempat yang benar",
+          "en": "Take it to the right facility"
+        },
+        "paragraphs": [
+          {
+            "id": "Cari drop point B3 di dinas lingkungan hidup setempat, bank sampah yang bekerja sama, atau toko elektronik yang punya program tarik kembali. Sebagian kota menyediakan jadwal pengumpulan limbah B3 rumah tangga secara berkala.",
+            "en": "Look for a hazardous waste drop point at the local environmental agency, a partner waste bank, or an electronics store with a take-back programme. Some cities run regular household hazardous waste collection days."
+          },
+          {
+            "id": "Jika belum ada fasilitas terdekat, simpan dengan aman sementara dan jangan mencampurnya dengan sampah biasa. Tekan pemerintah daerah dan pengelola bank sampah untuk menyediakan titik pengumpulan, karena ini kebutuhan layanan publik.",
+            "en": "If no nearby facility exists, store items safely for now and never mix them with ordinary waste. Ask local government and waste-bank managers to provide a collection point, because this is a public service need."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Hubungi dinas lingkungan hidup setempat untuk jadwal dan lokasi drop point terbaru.",
+            "en": "Contact the local environmental agency for the latest drop-off schedule and location."
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      "B3",
+      "baterai",
+      "merkuri",
+      "limbah berbahaya",
+      "hazardous waste",
+      "battery",
+      "mercury"
+    ],
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "simpan-baterai-bekas",
+    "category": "b3",
+    "title": {
+      "id": "Cara Aman Menyimpan Baterai Bekas",
+      "en": "How to Store Used Batteries Safely"
+    },
+    "summary": {
+      "id": "Baterai bekas masih menyimpan energi dan bahan kimia. Simpan dengan terminal tertutup, jauh dari panas, lalu setorkan ke drop point.",
+      "en": "Used batteries still hold energy and chemicals. Cover the terminals, keep them away from heat, and take them to a drop point."
+    },
+    "body": [
+      {
+        "heading": {
+          "id": "Risiko baterai bekas",
+          "en": "Risks of used batteries"
+        },
+        "paragraphs": [
+          {
+            "id": "Baterai lithium dan alkalin yang sudah lemah tetap bisa mengalami korsleting jika terminal positif dan negatif bersentuhan dengan logam, seperti kunci atau koin. Korsleting dapat menimbulkan panas, percikan, bahkan kebakaran.",
+            "en": "Weak lithium and alkaline batteries can still short-circuit if their positive and negative terminals touch metal, such as keys or coins. A short circuit can cause heat, sparks, and even fire."
+          },
+          {
+            "id": "Baterai yang bocor mengeluarkan cairan korosif. Jika terkena kulit atau mata, bilas dengan air bersih dan cari bantuan medis bila perlu. Jangan mencium atau mencoba membuka baterai.",
+            "en": "A leaking battery releases corrosive fluid. If it touches skin or eyes, rinse with clean water and seek medical help if needed. Do not sniff or try to open a battery."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Jangan menyimpan baterai di laci berisi koin, kunci, atau perkakas logam.",
+            "en": "Do not store batteries in a drawer with coins, keys, or metal tools."
+          },
+          {
+            "id": "Jauhkan dari sumber panas, sinar matahari langsung, dan jangkauan anak-anak.",
+            "en": "Keep away from heat, direct sunlight, and children."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Menyiapkan wadah penyimpanan",
+          "en": "Prepare a storage container"
+        },
+        "paragraphs": [
+          {
+            "id": "Gunakan wadah plastik atau kardus kecil yang kering. Rekatkan selotip bening pada terminal baterai, atau masukkan setiap baterai ke kantong plastik kecil secara terpisah. Cara ini mencegah kontak logam antarbaterai.",
+            "en": "Use a small dry plastic or cardboard container. Put clear tape over the battery terminals, or place each battery in its own small plastic bag. This prevents metal-to-metal contact between batteries."
+          },
+          {
+            "id": "Beri label 'BATERAI BEKAS' dan tanggal mulai pengumpulan. Simpan di tempat sejuk dan kering, bukan di dapur dekat kompor. Periksa wadah secara berkala; jika ada baterai yang bocor, pindahkan dengan sarung tangan dan bersihkan wadah.",
+            "en": "Label it 'USED BATTERIES' and add the collection start date. Store it somewhere cool and dry, not in a kitchen near the stove. Check the container regularly; if a battery leaks, move it with gloves and clean the container."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Jangan mencampur baterai basah atau baterai yang sudah rusak berat dengan yang masih kering.",
+            "en": "Do not mix wet or badly damaged batteries with dry ones."
+          },
+          {
+            "id": "Gunakan wadah terpisah untuk baterai kancing yang sangat kecil.",
+            "en": "Use a separate container for very small button cells."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Menyetorkan baterai",
+          "en": "Dropping batteries off"
+        },
+        "paragraphs": [
+          {
+            "id": "Banyak toko elektronik, bank sampah, dan pusat perbelanjaan menyediakan kotak baterai bekas. Tanyakan apakah mereka menerima semua jenis atau hanya baterai tertentu. Jangan menaruh baterai di tempat sampah biasa, karena bisa memicu kebakaran di truk pengangkut atau TPA.",
+            "en": "Many electronics shops, waste banks, and shopping centres provide battery boxes. Ask whether they accept all types or only specific ones. Never put batteries in ordinary rubbish, where they can start fires in collection trucks or landfills."
+          },
+          {
+            "id": "Jika belum ada drop point, simpan sementara dalam wadah berlabel dan hubungi dinas lingkungan hidup setempat. Jangan menimbun baterai di rumah bertahun-tahun hanya karena belum tahu harus dibawa ke mana.",
+            "en": "If there is no drop point yet, keep them temporarily in a labelled container and contact the local environmental agency. Do not stockpile batteries at home for years simply because you do not know where to take them."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Cari drop point terdekat melalui situs atau layanan pesan dinas lingkungan hidup kota/kabupaten.",
+            "en": "Find the nearest drop point through your city or district environmental agency website or messaging service."
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      "baterai",
+      "B3",
+      "drop point",
+      "battery",
+      "hazardous waste",
+      "storage"
+    ],
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "mengenal-sampah-residu",
+    "category": "residu",
+    "title": {
+      "id": "Mengenal Sampah Residu",
+      "en": "Understanding Residual Waste"
+    },
+    "summary": {
+      "id": "Residu adalah sampah yang belum punya jalur daur ulang aman. Mengenalnya membantu kamu mengurangi dan menanganinya dengan benar.",
+      "en": "Residue is waste with no safe recycling route yet. Knowing it helps you reduce and handle it correctly."
+    },
+    "body": [
+      {
+        "heading": {
+          "id": "Apa yang masuk residu",
+          "en": "What goes into residue"
+        },
+        "paragraphs": [
+          {
+            "id": "Residu mencakup sampah yang sulit didaur ulang atau berbahaya jika dicampur, seperti puntung rokok, tisu bekas, popok sekali pakai, pembalut, sachet multilayer, styrofoam, dan pecahan keramik. Kain sintetis yang sudah rusak juga sering berakhir di residu.",
+            "en": "Residue includes waste that is hard to recycle or risky to mix: cigarette butts, used tissues, disposable nappies, sanitary pads, multilayer sachets, styrofoam, and broken ceramics. Damaged synthetic fabric often ends up here too."
+          },
+          {
+            "id": "Anggapan bahwa semua residu pasti berakhir di TPA tidak sepenuhnya benar. Sebagian kota punya fasilitas pengolahan sampah menjadi energi atau bahan bakar alternatif. Namun fasilitas ini tidak menggantikan upaya mengurangi sampah sejak awal.",
+            "en": "The idea that all residue necessarily goes to landfill is not fully accurate. Some cities have waste-to-energy or alternative-fuel facilities. But these facilities do not replace reducing waste at the source."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Pisahkan residu dari organik dan bahan daur ulang agar tidak mencemari keduanya.",
+            "en": "Keep residue separate from organics and recyclables so it does not contaminate them."
+          },
+          {
+            "id": "Tanyakan ke bank sampah setempat apa saja yang mereka terima.",
+            "en": "Ask your local waste bank what they accept."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Mengurangi residu di rumah",
+          "en": "Reducing residue at home"
+        },
+        "paragraphs": [
+          {
+            "id": "Cara paling efektif adalah mengurangi barang sekali pakai sebelum menjadi residu. Bawa tas belanja, botol minum, dan wadah makanan sendiri. Pilih produk isi ulang atau kemasan besar. Untuk kebutuhan bayi, pertimbangkan popok kain bila memungkinkan.",
+            "en": "The most effective way is to reduce single-use items before they become residue. Bring your own shopping bag, water bottle, and food container. Choose refills or larger packaging. For babies, consider cloth nappies where feasible."
+          },
+          {
+            "id": "Di dapur, masak sesuai kebutuhan dan simpan sisanya dengan benar agar tidak terbuang. Di kamar mandi, pilih produk yang tahan lama dan hindari tisu basah bila sabun dan air tersedia. Perubahan kecil yang dilakukan rutin lebih berdampak daripada aksi besar sesekali.",
+            "en": "In the kitchen, cook to need and store leftovers properly so they are not wasted. In the bathroom, choose durable products and avoid wet wipes when soap and water are available. Small consistent changes matter more than occasional grand gestures."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Buat catatan belanja agar tidak membeli barang yang akhirnya terbuang.",
+            "en": "Keep a shopping list so you do not buy things that end up wasted."
+          },
+          {
+            "id": "Ganti tisu dapur dengan kain lap yang bisa dicuci.",
+            "en": "Replace kitchen paper with washable cloths."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Membuang residu dengan aman",
+          "en": "Disposing of residue safely"
+        },
+        "paragraphs": [
+          {
+            "id": "Residu sebaiknya dikemas dalam kantong tertutup agar tidak berserakan dan tidak menarik hewan. Untuk sampah tajam seperti pecahan kaca atau jarum, gunakan wadah keras dan beri label sebelum dibuang. Jangan mencampur pecahan kaca dengan kantong plastik biasa.",
+            "en": "Bag residue securely so it does not scatter or attract animals. For sharps such as broken glass or needles, use a rigid container and label it before disposal. Do not put broken glass in an ordinary plastic bag."
+          },
+          {
+            "id": "Ikuti jadwal pengangkutan dari RT/RW atau dinas lingkungan hidup setempat. Jika ada layanan pemilahan, letakkan residu di tempat yang ditentukan. Jangan membakar residu di halaman, karena asapnya bisa mengandung bahan berbahaya.",
+            "en": "Follow the collection schedule from your neighbourhood or local environmental agency. If sorting services exist, place residue in the designated bin. Do not burn residue in the yard: the smoke can contain harmful substances."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Gunakan wadah bekas yang keras dan bertutup untuk pecahan kaca, lalu beri label 'TAJAM'.",
+            "en": "Use a rigid, lidded container for broken glass and label it 'SHARP'."
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      "residu",
+      "sampah sisa",
+      "popok",
+      "styrofoam",
+      "residual waste",
+      "landfill"
+    ],
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  {
+    "slug": "kurangi-sampah-residu",
+    "category": "residu",
+    "title": {
+      "id": "Mengurangi Sampah Residu Sehari-hari",
+      "en": "Reducing Everyday Residual Waste"
+    },
+    "summary": {
+      "id": "Residu tidak bisa hilang sendiri. Strategi paling ampuh adalah menekan barang sekali pakai dan memilih kemasan yang bisa diolah.",
+      "en": "Residue does not disappear on its own. The strongest strategy is to cut single-use items and choose packaging that can be processed."
+    },
+    "body": [
+      {
+        "heading": {
+          "id": "Audit singkat tempat sampah",
+          "en": "A quick bin audit"
+        },
+        "paragraphs": [
+          {
+            "id": "Kosongkan tempat sampah residu dan perhatikan isinya. Catat tiga barang yang paling sering muncul, misalnya sachet, tisu, atau bungkus makanan. Data sederhana ini menunjukkan kebiasaan mana yang perlu diubah lebih dulu.",
+            "en": "Empty your residue bin and look at what is inside. Note the three items that appear most often, such as sachets, tissues, or food wrappers. This simple record shows which habit to change first."
+          },
+          {
+            "id": "Lakukan audit selama satu minggu, bukan hanya sehari, karena pola belanja dan hari libur memengaruhi hasil. Foto isinya sebelum dibuang agar kamu bisa membandingkan setelah mencoba perubahan.",
+            "en": "Audit for a week, not just a day, because shopping patterns and weekends affect the result. Photograph the contents before disposal so you can compare after trying changes."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Jangan menghakimi diri sendiri; fokus pada satu perubahan yang paling mudah.",
+            "en": "Do not judge yourself; focus on the easiest change first."
+          },
+          {
+            "id": "Ajak seluruh anggota rumah agar hasilnya konsisten.",
+            "en": "Include everyone at home so the result is consistent."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Tiga perubahan berdampak",
+          "en": "Three high-impact changes"
+        },
+        "paragraphs": [
+          {
+            "id": "Pertama, beralih dari sachet ke produk isi ulang atau ukuran besar. Kedua, bawa wadah makanan sendiri saat membeli takeaway, dan tolak sendok plastik bila tidak perlu. Ketiga, ganti tisu basah dan tisu dapur dengan kain yang bisa dicuci.",
+            "en": "First, switch from sachets to refills or larger sizes. Second, bring your own food container for takeaway and decline plastic cutlery when not needed. Third, replace wet wipes and kitchen paper with washable cloths."
+          },
+          {
+            "id": "Untuk barang yang belum bisa dihindari, cari alternatif yang lebih mudah didaur ulang. Misalnya, pilih kemasan kertas atau kaleng daripada multilayer, dan pilih produk yang punya program tarik kembali kemasan.",
+            "en": "For items you cannot avoid yet, look for alternatives that are easier to recycle. For example, choose paper or metal packaging over multilayer, and prefer products with a packaging take-back programme."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Simpan tas belanja lipat di dekat pintu agar tidak lupa.",
+            "en": "Keep a foldable shopping bag near the door so you do not forget it."
+          },
+          {
+            "id": "Mulai dari satu kebiasaan selama dua minggu sebelum menambah yang lain.",
+            "en": "Start with one habit for two weeks before adding another."
+          }
+        ]
+      },
+      {
+        "heading": {
+          "id": "Menutup siklus residu",
+          "en": "Closing the residue loop"
+        },
+        "paragraphs": [
+          {
+            "id": "Setelah mengurangi, residu yang tersisa tetap perlu dikelola dengan benar. Gunakan kantong tertutup, ikuti jadwal angkut, dan jangan membuang ke saluran air atau membakar di rumah. Untuk kota yang punya layanan pengomposan atau daur ulang, pastikan kamu memisahkan bahan yang diterima.",
+            "en": "After reducing, the remaining residue still needs correct handling. Use closed bags, follow the collection schedule, and never dump into drains or burn at home. For cities with composting or recycling services, make sure you separate the accepted materials."
+          },
+          {
+            "id": "Perubahan sistem juga penting. Dukung kebijakan pemilahan di tingkat RT/RW, tanyakan ke pengelola kawasan tentang tempat sampah terpisah, dan ajak tetangga mencoba bank sampah. Upaya individu akan lebih kuat jika didukung layanan dan aturan yang jelas.",
+            "en": "System change matters too. Support sorting policies at neighbourhood level, ask building managers for separated bins, and invite neighbours to try a waste bank. Individual effort is stronger when services and clear rules support it."
+          }
+        ],
+        "tips": [
+          {
+            "id": "Tanyakan ke pengelola bank sampah jenis residu apa yang bisa diterima untuk pengolahan lanjutan.",
+            "en": "Ask your waste bank which residue types it can pass to further processing."
+          }
+        ]
+      }
+    ],
+    "keywords": [
+      "residu",
+      "zero waste",
+      "sachet",
+      "reduce",
+      "residual waste",
+      "single-use"
+    ],
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/"
+  }
+]

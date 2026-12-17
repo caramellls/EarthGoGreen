@@ -1,0 +1,168 @@
+{
+  "categories": {
+    "organik": {
+      "name": {
+        "id": "Organik",
+        "en": "Organic"
+      },
+      "tips": [
+        {
+          "id": "Pisahkan sisa makanan dari plastik dan kertas.",
+          "en": "Keep food scraps away from plastic and paper."
+        },
+        {
+          "id": "Kompos sisa sayur dan buah di wadah tertutup.",
+          "en": "Compost vegetable and fruit scraps in a closed container."
+        },
+        {
+          "id": "Tiriskan sebelum dibuang agar tidak berbau.",
+          "en": "Drain before disposal to prevent odors."
+        }
+      ]
+    },
+    "anorganik_guna_ulang": {
+      "name": {
+        "id": "Anorganik Guna Ulang",
+        "en": "Reusable Inorganic"
+      },
+      "tips": [
+        {
+          "id": "Cuci dan keringkan barang sebelum dipakai ulang.",
+          "en": "Clean and dry items before reuse."
+        },
+        {
+          "id": "Donasikan pakaian dan sepatu yang masih layak.",
+          "en": "Donate clothes and shoes that are still wearable."
+        },
+        {
+          "id": "Prioritaskan barang yang masih utuh, bukan yang rusak.",
+          "en": "Prioritize intact items over damaged ones."
+        }
+      ]
+    },
+    "anorganik_daur_ulang": {
+      "name": {
+        "id": "Anorganik Daur Ulang",
+        "en": "Recyclable Inorganic"
+      },
+      "tips": [
+        {
+          "id": "Bersihkan dan keringkan plastik, kertas, logam, dan kaca.",
+          "en": "Clean and dry plastic, paper, metal, and glass."
+        },
+        {
+          "id": "Pisahkan material berdasarkan jenisnya.",
+          "en": "Separate materials by type."
+        },
+        {
+          "id": "Setorkan ke bank sampah atau pengepul terdekat.",
+          "en": "Take it to a nearby waste bank or collector."
+        }
+      ]
+    },
+    "b3": {
+      "name": {
+        "id": "B3",
+        "en": "Hazardous (B3)"
+      },
+      "tips": [
+        {
+          "id": "Jangan mencampur limbah B3 dengan sampah rumah tangga.",
+          "en": "Never mix B3 waste with household trash."
+        },
+        {
+          "id": "Simpan baterai di wadah tertutup dan beri label.",
+          "en": "Store batteries in a closed, labeled container."
+        },
+        {
+          "id": "Serahkan ke drop point B3 resmi.",
+          "en": "Take it to an official B3 drop point."
+        }
+      ]
+    },
+    "residu": {
+      "name": {
+        "id": "Residu",
+        "en": "Residual"
+      },
+      "tips": [
+        {
+          "id": "Kurangi barang sekali pakai sejak awal.",
+          "en": "Reduce single-use items from the start."
+        },
+        {
+          "id": "Bungkus sampah tajam sebelum dibuang.",
+          "en": "Wrap sharp waste before disposal."
+        },
+        {
+          "id": "Buang ke tempat sampah residu yang tertutup.",
+          "en": "Dispose of it in a closed residual bin."
+        }
+      ]
+    }
+  },
+  "class_mapping": {
+    "battery": "b3",
+    "biological": "organik",
+    "brown-glass": "anorganik_daur_ulang",
+    "cardboard": "anorganik_daur_ulang",
+    "clothes": "anorganik_guna_ulang",
+    "glass": "anorganik_daur_ulang",
+    "green-glass": "anorganik_daur_ulang",
+    "metal": "anorganik_daur_ulang",
+    "paper": "anorganik_daur_ulang",
+    "plastic": "anorganik_daur_ulang",
+    "shoes": "anorganik_guna_ulang",
+    "trash": "residu"
+  },
+  "class_labels": {
+    "battery": {
+      "id": "Baterai",
+      "en": "Battery"
+    },
+    "biological": {
+      "id": "Sampah Organik",
+      "en": "Organic Waste"
+    },
+    "brown-glass": {
+      "id": "Kaca Cokelat",
+      "en": "Brown Glass"
+    },
+    "cardboard": {
+      "id": "Kardus",
+      "en": "Cardboard"
+    },
+    "clothes": {
+      "id": "Pakaian",
+      "en": "Clothes"
+    },
+    "glass": {
+      "id": "Kaca",
+      "en": "Glass"
+    },
+    "green-glass": {
+      "id": "Kaca Hijau",
+      "en": "Green Glass"
+    },
+    "metal": {
+      "id": "Logam",
+      "en": "Metal"
+    },
+    "paper": {
+      "id": "Kertas",
+      "en": "Paper"
+    },
+    "plastic": {
+      "id": "Plastik",
+      "en": "Plastic"
+    },
+    "shoes": {
+      "id": "Sepatu",
+      "en": "Shoes"
+    },
+    "trash": {
+      "id": "Sampah Residu",
+      "en": "Residual Waste"
+    }
+  }
+}

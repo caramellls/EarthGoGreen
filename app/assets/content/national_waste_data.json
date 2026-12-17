@@ -1,0 +1,296 @@
+{
+  "source": {
+    "name": "SIPSN — Sistem Informasi Pengelolaan Sampah Nasional",
+    "publisher": "Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup",
+    "url": "https://sampahnasional.kemenlh.go.id/",
+    "fallback_url": "https://sampahnasional.kemenlh.go.id/",
+    "site_label": "Data Terverifikasi Update 2026"
+  },
+  "scraped_at": "2026-12-09T13:47:36Z",
+  "national": {
+    "population": 275657261,
+    "tpa_count": 504,
+    "regencies_total": 514,
+    "regencies_with_data": 510,
+    "waste_generated_tpd": 144157.2,
+    "waste_managed_tpd": 35585.3,
+    "waste_unmanaged_tpd": 108571.8,
+    "managed_percent": 24.7,
+    "verified_regencies": 488,
+    "sanction_progress_percent": 49.0
+  },
+  "provinces": [
+    {
+      "name": "Jawa Barat",
+      "waste_tpd": 25658.3,
+      "managed_tpd": 3330.5,
+      "managed_percent": 13.0,
+      "regencies": 27
+    },
+    {
+      "name": "Jawa Timur",
+      "waste_tpd": 18076.2,
+      "managed_tpd": 8998.8,
+      "managed_percent": 49.8,
+      "regencies": 38
+    },
+    {
+      "name": "Jawa Tengah",
+      "waste_tpd": 17117.6,
+      "managed_tpd": 4567.3,
+      "managed_percent": 26.7,
+      "regencies": 34
+    },
+    {
+      "name": "DKI Jakarta",
+      "waste_tpd": 8702.1,
+      "managed_tpd": 1768.8,
+      "managed_percent": 20.3,
+      "regencies": 6
+    },
+    {
+      "name": "Banten",
+      "waste_tpd": 8288.7,
+      "managed_tpd": 1486.4,
+      "managed_percent": 17.9,
+      "regencies": 8
+    },
+    {
+      "name": "Sumatera Utara",
+      "waste_tpd": 8281.1,
+      "managed_tpd": 1821.6,
+      "managed_percent": 22.0,
+      "regencies": 32
+    },
+    {
+      "name": "Sulawesi Selatan",
+      "waste_tpd": 4943.4,
+      "managed_tpd": 1611.1,
+      "managed_percent": 32.6,
+      "regencies": 24
+    },
+    {
+      "name": "Lampung",
+      "waste_tpd": 4667.1,
+      "managed_tpd": 1050.6,
+      "managed_percent": 22.5,
+      "regencies": 15
+    },
+    {
+      "name": "Sumatera Selatan",
+      "waste_tpd": 4399.8,
+      "managed_tpd": 956.8,
+      "managed_percent": 21.7,
+      "regencies": 17
+    },
+    {
+      "name": "Riau",
+      "waste_tpd": 3817.6,
+      "managed_tpd": 602.8,
+      "managed_percent": 15.8,
+      "regencies": 12
+    },
+    {
+      "name": "Bali",
+      "waste_tpd": 3795.7,
+      "managed_tpd": 726.6,
+      "managed_percent": 19.1,
+      "regencies": 9
+    },
+    {
+      "name": "Sumatera Barat",
+      "waste_tpd": 2817.6,
+      "managed_tpd": 1245.7,
+      "managed_percent": 44.2,
+      "regencies": 19
+    },
+    {
+      "name": "Kalimantan Barat",
+      "waste_tpd": 2781.7,
+      "managed_tpd": 139.8,
+      "managed_percent": 5.0,
+      "regencies": 14
+    },
+    {
+      "name": "Nusa Tenggara Barat",
+      "waste_tpd": 2543.4,
+      "managed_tpd": 742.8,
+      "managed_percent": 29.2,
+      "regencies": 10
+    },
+    {
+      "name": "Aceh",
+      "waste_tpd": 2467.0,
+      "managed_tpd": 417.2,
+      "managed_percent": 16.9,
+      "regencies": 23
+    },
+    {
+      "name": "Nusa Tenggara Timur",
+      "waste_tpd": 2341.0,
+      "managed_tpd": 861.1,
+      "managed_percent": 36.8,
+      "regencies": 22
+    },
+    {
+      "name": "Kalimantan Selatan",
+      "waste_tpd": 2253.9,
+      "managed_tpd": 748.4,
+      "managed_percent": 33.2,
+      "regencies": 13
+    },
+    {
+      "name": "Kalimantan Timur",
+      "waste_tpd": 2236.8,
+      "managed_tpd": 753.1,
+      "managed_percent": 33.7,
+      "regencies": 9
+    },
+    {
+      "name": "DI Yogyakarta",
+      "waste_tpd": 1925.2,
+      "managed_tpd": 752.8,
+      "managed_percent": 39.1,
+      "regencies": 5
+    },
+    {
+      "name": "Jambi",
+      "waste_tpd": 1893.4,
+      "managed_tpd": 607.2,
+      "managed_percent": 32.1,
+      "regencies": 11
+    },
+    {
+      "name": "Kepulauan Riau",
+      "waste_tpd": 1730.2,
+      "managed_tpd": 205.1,
+      "managed_percent": 11.9,
+      "regencies": 7
+    },
+    {
+      "name": "Sulawesi Tengah",
+      "waste_tpd": 1598.4,
+      "managed_tpd": 456.3,
+      "managed_percent": 28.5,
+      "regencies": 13
+    },
+    {
+      "name": "Sulawesi Utara",
+      "waste_tpd": 1431.9,
+      "managed_tpd": 130.6,
+      "managed_percent": 9.1,
+      "regencies": 15
+    },
+    {
+      "name": "Kalimantan Tengah",
+      "waste_tpd": 1397.3,
+      "managed_tpd": 289.9,
+      "managed_percent": 20.7,
+      "regencies": 14
+    },
+    {
+      "name": "Sulawesi Tenggara",
+      "waste_tpd": 1393.8,
+      "managed_tpd": 365.0,
+      "managed_percent": 26.2,
+      "regencies": 17
+    },
+    {
+      "name": "Maluku",
+      "waste_tpd": 1007.3,
+      "managed_tpd": 19.4,
+      "managed_percent": 1.9,
+      "regencies": 11
+    },
+    {
+      "name": "Bengkulu",
+      "waste_tpd": 1006.9,
+      "managed_tpd": 156.5,
+      "managed_percent": 15.5,
+      "regencies": 10
+    },
+    {
+      "name": "Sulawesi Barat",
+      "waste_tpd": 727.4,
+      "managed_tpd": 58.9,
+      "managed_percent": 8.1,
+      "regencies": 6
+    },
+    {
+      "name": "Maluku Utara",
+      "waste_tpd": 691.1,
+      "managed_tpd": 60.3,
+      "managed_percent": 8.7,
+      "regencies": 10
+    },
+    {
+      "name": "Papua Tengah",
+      "waste_tpd": 685.3,
+      "managed_tpd": 87.9,
+      "managed_percent": 12.8,
+      "regencies": 8
+    },
+    {
+      "name": "Kepulauan Bangka Belitung",
+      "waste_tpd": 684.9,
+      "managed_tpd": 95.6,
+      "managed_percent": 14.0,
+      "regencies": 7
+    },
+    {
+      "name": "Papua Pegunungan",
+      "waste_tpd": 586.8,
+      "managed_tpd": 116.3,
+      "managed_percent": 19.8,
+      "regencies": 8
+    },
+    {
+      "name": "Gorontalo",
+      "waste_tpd": 576.1,
+      "managed_tpd": 187.8,
+      "managed_percent": 32.6,
+      "regencies": 6
+    },
+    {
+      "name": "Papua",
+      "waste_tpd": 469.0,
+      "managed_tpd": 14.6,
+      "managed_percent": 3.1,
+      "regencies": 8
+    },
+    {
+      "name": "Kalimantan Utara",
+      "waste_tpd": 358.1,
+      "managed_tpd": 103.6,
+      "managed_percent": 28.9,
+      "regencies": 5
+    },
+    {
+      "name": "Papua Barat Daya",
+      "waste_tpd": 309.1,
+      "managed_tpd": 38.3,
+      "managed_percent": 12.4,
+      "regencies": 6
+    },
+    {
+      "name": "Papua Barat",
+      "waste_tpd": 251.8,
+      "managed_tpd": 0.1,
+      "managed_percent": 0.0,
+      "regencies": 7
+    },
+    {
+      "name": "Papua Selatan",
+      "waste_tpd": 244.1,
+      "managed_tpd": 9.5,
+      "managed_percent": 3.9,
+      "regencies": 4
+    }
+  ],
+  "filter": {
+    "rows_in_table": 520,
+    "rows_used": 510,
+    "rows_skipped": 10,
+    "method": "Hanya baris dengan provinsi, kabupaten/kota, timbulan numerik, dan % sampah terkelola yang dipakai. Angka nasional dan provinsi dihitung dari baris-baris tersebut, bukan dari kartu KPI situs."
+  }
+}

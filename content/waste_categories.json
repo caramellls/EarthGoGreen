@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "organik",
+    "name": {
+      "id": "Organik",
+      "en": "Organic"
+    },
+    "description": {
+      "id": "Sampah organik adalah sisa makhluk hidup yang mudah terurai secara alami, seperti sisa makanan, daun, dan ranting.",
+      "en": "Organic waste is biodegradable material from living things, such as food scraps, leaves, and twigs."
+    },
+    "examples": [
+      {
+        "id": "Sisa makanan",
+        "en": "Food scraps"
+      },
+      {
+        "id": "Kulit buah",
+        "en": "Fruit peels"
+      },
+      {
+        "id": "Daun dan ranting",
+        "en": "Leaves and twigs"
+      },
+      {
+        "id": "Ampas kopi",
+        "en": "Coffee grounds"
+      }
+    ],
+    "environmental_impact": {
+      "id": "Jika tercampur di TPA, sampah organik menghasilkan gas metana dan air lindi yang mencemari lingkungan. Jika dikompos, sampah organik berubah menjadi pupuk yang menyuburkan tanah.",
+      "en": "In landfills, organic waste produces methane and leachate that pollute the environment. When composted, it becomes nutrient-rich fertilizer."
+    },
+    "disposal_tips": {
+      "id": "Pisahkan sampah organik dari sampah kering, tiriskan, lalu kompos atau serahkan ke bank sampah organik.",
+      "en": "Separate organic waste from dry waste, drain it, then compost it or take it to an organic waste bank."
+    },
+    "color_hex": "#43A047",
+    "icon": "compost",
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/",
+    "sort_order": 1
+  },
+  {
+    "slug": "anorganik_guna_ulang",
+    "name": {
+      "id": "Anorganik Guna Ulang",
+      "en": "Reusable Inorganic"
+    },
+    "description": {
+      "id": "Sampah anorganik guna ulang adalah material yang masih utuh dan layak dipakai kembali tanpa perlu diproses ulang.",
+      "en": "Reusable inorganic waste is material that is still intact and can be used again without reprocessing."
+    },
+    "examples": [
+      {
+        "id": "Botol kaca utuh",
+        "en": "Intact glass bottles"
+      },
+      {
+        "id": "Toples plastik",
+        "en": "Plastic jars"
+      },
+      {
+        "id": "Pakaian layak pakai",
+        "en": "Wearable clothes"
+      },
+      {
+        "id": "Sepatu masih bagus",
+        "en": "Shoes in good condition"
+      }
+    ],
+    "environmental_impact": {
+      "id": "Memakai ulang barang memperpanjang umur pakainya dan mengurangi kebutuhan produksi baru, sehingga emisi dan konsumsi energi ikut turun.",
+      "en": "Reusing items extends their useful life and reduces the need for new production, lowering emissions and energy use."
+    },
+    "disposal_tips": {
+      "id": "Bersihkan barang, cek kondisinya, lalu pakai kembali, donasikan, atau titipkan ke bank sampah guna ulang.",
+      "en": "Clean the item, check its condition, then reuse it, donate it, or leave it at a reuse-focused waste bank."
+    },
+    "color_hex": "#00897B",
+    "icon": "replay",
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/",
+    "sort_order": 2
+  },
+  {
+    "slug": "anorganik_daur_ulang",
+    "name": {
+      "id": "Anorganik Daur Ulang",
+      "en": "Recyclable Inorganic"
+    },
+    "description": {
+      "id": "Sampah anorganik daur ulang adalah material yang bisa diproses menjadi bahan baku baru, seperti plastik, kertas, kardus, logam, dan kaca.",
+      "en": "Recyclable inorganic waste can be processed into new raw materials, such as plastic, paper, cardboard, metal, and glass."
+    },
+    "examples": [
+      {
+        "id": "Botol plastik PET",
+        "en": "PET plastic bottles"
+      },
+      {
+        "id": "Kertas dan kardus",
+        "en": "Paper and cardboard"
+      },
+      {
+        "id": "Kaleng minuman",
+        "en": "Beverage cans"
+      },
+      {
+        "id": "Kaca pecah",
+        "en": "Broken glass"
+      }
+    ],
+    "environmental_impact": {
+      "id": "Daur ulang mengurangi sampah ke TPA dan menghemat energi dibanding membuat bahan baru. Namun prosesnya tetap butuh energi, jadi kurangi konsumsi lebih dulu.",
+      "en": "Recycling reduces landfill waste and saves energy compared with making new materials. It still requires energy, so reduce consumption first."
+    },
+    "disposal_tips": {
+      "id": "Bersihkan dan keringkan material, pisahkan per jenis, lalu setorkan ke bank sampah atau pengepul terdekat.",
+      "en": "Clean and dry the material, separate it by type, then take it to a waste bank or local collector."
+    },
+    "color_hex": "#1E88E5",
+    "icon": "recycling",
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/",
+    "sort_order": 3
+  },
+  {
+    "slug": "b3",
+    "name": {
+      "id": "B3",
+      "en": "Hazardous (B3)"
+    },
+    "description": {
+      "id": "Limbah B3 adalah bahan berbahaya dan beracun yang bisa mencemari tanah, air, dan kesehatan manusia jika dibuang sembarangan.",
+      "en": "B3 waste is hazardous and toxic material that can contaminate soil, water, and human health if discarded improperly."
+    },
+    "examples": [
+      {
+        "id": "Baterai bekas",
+        "en": "Used batteries"
+      },
+      {
+        "id": "Lampu neon bekas",
+        "en": "Used fluorescent lamps"
+      },
+      {
+        "id": "Obat kedaluwarsa",
+        "en": "Expired medicine"
+      },
+      {
+        "id": "Cat dan pelarut",
+        "en": "Paint and solvents"
+      }
+    ],
+    "environmental_impact": {
+      "id": "Logam berat dan bahan kimia di limbah B3 dapat meresap ke tanah dan air, membahayakan ekosistem serta kesehatan warga sekitar.",
+      "en": "Heavy metals and chemicals in B3 waste can leach into soil and water, harming ecosystems and nearby communities."
+    },
+    "disposal_tips": {
+      "id": "Jangan campur dengan sampah rumah tangga. Simpan di wadah tertutup dan serahkan ke drop point limbah B3 atau bank sampah yang menerima.",
+      "en": "Do not mix with household waste. Store in a closed container and take it to a B3 drop point or a waste bank that accepts it."
+    },
+    "color_hex": "#E53935",
+    "icon": "warning",
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/",
+    "sort_order": 4
+  },
+  {
+    "slug": "residu",
+    "name": {
+      "id": "Residu",
+      "en": "Residual"
+    },
+    "description": {
+      "id": "Sampah residu adalah sampah yang sulit atau tidak bisa didaur ulang, sehingga perlu diminimalkan sejak awal.",
+      "en": "Residual waste is waste that is difficult or impossible to recycle, so it should be minimized from the start."
+    },
+    "examples": [
+      {
+        "id": "Puntung rokok",
+        "en": "Cigarette butts"
+      },
+      {
+        "id": "Popok sekali pakai",
+        "en": "Disposable diapers"
+      },
+      {
+        "id": "Masker sekali pakai",
+        "en": "Disposable masks"
+      },
+      {
+        "id": "Styrofoam kotor",
+        "en": "Dirty styrofoam"
+      }
+    ],
+    "environmental_impact": {
+      "id": "Residu menumpuk di TPA dan sulit terurai. Membakar residu sembarangan juga menghasilkan polusi udara yang berbahaya.",
+      "en": "Residual waste piles up in landfills and decomposes slowly. Burning it improperly also creates harmful air pollution."
+    },
+    "disposal_tips": {
+      "id": "Kurangi penggunaan barang sekali pakai, pisahkan residu, dan buang ke tempat sampah residu yang tertutup.",
+      "en": "Reduce single-use items, separate residual waste, and dispose of it in a closed residual bin."
+    },
+    "color_hex": "#6D4C41",
+    "icon": "delete",
+    "source_name": "KLHK / SIPSN",
+    "source_url": "https://sampahnasional.kemenlh.go.id/",
+    "sort_order": 5
+  }
+]

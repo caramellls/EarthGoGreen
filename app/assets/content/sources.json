@@ -1,0 +1,74 @@
+[
+  {
+    "name": "SIPSN — Sistem Informasi Pengelolaan Sampah Nasional",
+    "url": "https://sampahnasional.kemenlh.go.id/",
+    "license": "Data publik pemerintah",
+    "license_en": "Public government data",
+    "usage": "Standar 5 kategori sampah, panduan pemilahan, data timbulan per kabupaten/kota, dan konteks hasil scan.",
+    "usage_en": "The 5 waste categories, sorting guidance, district/city waste generation, and scan result context."
+  },
+  {
+    "name": "KLH/BPLH — Buku Statistik 2024",
+    "url": "https://kemenlh.go.id/dashboard/public/storage/publications/1hxMcuDg2lS4Jmzj7WLrv5C7DFanJRSeBdlmKJsq.pdf",
+    "license": "Publikasi pemerintah",
+    "license_en": "Government publication",
+    "usage": "Angka nasional pengelolaan sampah 2024: 20,33 juta ton dikelola dan 4,07 juta ton didaur ulang.",
+    "usage_en": "National 2024 waste figures: 20.33 million tonnes managed and 4.07 million tonnes recycled."
+  },
+  {
+    "name": "BPS — Statistik Lingkungan Hidup Indonesia",
+    "url": "https://www.bps.go.id/id",
+    "license": "Publikasi statistik resmi",
+    "license_en": "Official statistical publication",
+    "usage": "Data lingkungan hidup tahunan untuk membandingkan tren nasional.",
+    "usage_en": "Annual environment statistics for comparing national trends."
+  },
+  {
+    "name": "Waste4Change",
+    "url": "https://waste4change.com/id",
+    "license": "Artikel edukasi publik",
+    "license_en": "Public educational articles",
+    "usage": "Tips praktis pengomposan, daur ulang, pengurangan sampah, dan penanganan limbah B3 rumah tangga.",
+    "usage_en": "Practical composting, recycling, waste reduction, and household hazardous waste tips."
+  },
+  {
+    "name": "Kaggle — Garbage Classification (12 Classes)",
+    "url": "https://www.kaggle.com/datasets/mostafaabla/garbage-classification",
+    "license": "Periksa lisensi pada halaman dataset",
+    "license_en": "Check the licence on the dataset page",
+    "usage": "Dataset gambar untuk lapisan klasifikasi offline 12 kelas. Gambar mentah tidak didistribusikan di aplikasi.",
+    "usage_en": "Image dataset for the offline 12-class layer. Raw images are not redistributed in the app."
+  },
+  {
+    "name": "World Bank — What a Waste 3.0",
+    "url": "https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database",
+    "license": "CC BY 4.0",
+    "license_en": "CC BY 4.0",
+    "usage": "Data lintas negara: timbulan, komposisi, pengumpulan, pengolahan, pembuangan, legislasi, dan plastik.",
+    "usage_en": "Cross-country data: generation, composition, collection, treatment, disposal, legislation, and plastics."
+  },
+  {
+    "name": "UNEP — Global Waste Management Outlook 2024",
+    "url": "https://www.unep.org/resources/global-waste-management-outlook-2024",
+    "license": "Laporan resmi UNEP & ISWA",
+    "license_en": "Official UNEP & ISWA report",
+    "usage": "Konteks global pengelolaan sampah dan pembanding kebijakan.",
+    "usage_en": "Global waste management context and policy comparison."
+  },
+  {
+    "name": "Uni Eropa — label pemilahan harmonis (JRC)",
+    "url": "https://green-forum.ec.europa.eu/green-business/packaging-and-packaging-waste-regulation-implementation_en?prefLang=da",
+    "license": "Publikasi resmi Uni Eropa",
+    "license_en": "Official European Union publication",
+    "usage": "Referensi desain kategori dan ikon pemilahan. Label wajib berlaku paling cepat 12 Agustus 2028.",
+    "usage_en": "Reference for category and sorting icon design. Mandatory labels apply no earlier than 12 August 2028."
+  },
+  {
+    "name": "Plus Jakarta Sans",
+    "url": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
+    "license": "SIL Open Font License 1.1",
+    "license_en": "SIL Open Font License 1.1",
+    "usage": "Font antarmuka EarthGoGreen.",
+    "usage_en": "EarthGoGreen interface font."
+  }
+]

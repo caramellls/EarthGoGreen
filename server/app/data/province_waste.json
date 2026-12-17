@@ -1,0 +1,3681 @@
+{
+ "source": "SIPSN - Kementerian Lingkungan Hidup",
+ "source_url": "https://sampahnasional.kemenlh.go.id/",
+ "export_url": "https://sampahnasional.kemenlh.go.id/export/statistik-pengelolaan-sampah",
+ "period": "Data terverifikasi 2026",
+ "generated_at": "2026-12-14",
+ "exported_at": "14/12/2026 12:01",
+ "summary": {
+  "Jumlah TPA": "504",
+  "Koefisien": "0,48",
+  "Rasio APBD (%)": "1,98",
+  "Jumlah Penduduk": "275.657.261",
+  "Progress Sanksi Administrasi (%)": "49,03",
+  "Sudah Verifikasi Lapangan": "488",
+  "Persentase Verifikasi (%)": "93,85",
+  "Sampah Terkelola (%)": "24,69",
+  "Sampah Terkelola (tpd)": "35.591",
+  "Sampah Belum Terkelola (%)": "75,31",
+  "Sampah Belum Terkelola (tpd)": "108.567"
+ },
+ "facilities": {
+  "Kota - Metropolitan": "20",
+  "Kota - Sedang": "58",
+  "Kota - Besar": "10",
+  "Kota - Kecil": "6",
+  "Kab - Metropolitan": "65",
+  "Kab - Sedang": "241",
+  "Kab - Besar": "52",
+  "Kab - Kecil": "41",
+  "Provinsi": "38",
+  "Kota/Kabupaten": "510",
+  "Timbulan (tpd)": "144.157",
+  "BSU Aktif": "22.212",
+  "BSI Aktif": "408",
+  "TPS 3R Aktif": "2.875"
+ },
+ "national": {
+  "tpd": 144148.0,
+  "annual_ton": 52614020.0,
+  "managed_pct": 24.69,
+  "bsu_active": 22204,
+  "bsi_active": 408,
+  "city_count": 510,
+  "province_count": 38
+ },
+ "provinces": [
+  {
+   "province": "Jawa Barat",
+   "tpd": 25658.0,
+   "annual_ton": 9365170.0,
+   "managed_pct": 12.98,
+   "bsu_active": 2921,
+   "bsi_active": 43,
+   "city_count": 27,
+   "tpa_types": {
+    "Open Dumping": 22,
+    "Controlled Landfill": 3
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Bogor",
+     "tpd": 2784.0,
+     "managed_pct": 22.1,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bekasi",
+     "tpd": 2404.0,
+     "managed_pct": 2.58,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Bekasi",
+     "tpd": 1801.0,
+     "managed_pct": 5.52,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bandung",
+     "tpd": 1762.0,
+     "managed_pct": 7.77,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Bandung",
+     "tpd": 1574.0,
+     "managed_pct": 22.18,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Cianjur",
+     "tpd": 1305.0,
+     "managed_pct": 2.67,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Depok",
+     "tpd": 1277.0,
+     "managed_pct": 17.36,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Cirebon",
+     "tpd": 1250.0,
+     "managed_pct": 3.18,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Garut",
+     "tpd": 1141.0,
+     "managed_pct": 13.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sukabumi",
+     "tpd": 1128.0,
+     "managed_pct": 23.94,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Indramayu",
+     "tpd": 1122.0,
+     "managed_pct": 8.59,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Karawang",
+     "tpd": 1067.0,
+     "managed_pct": 3.69,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Majalengka",
+     "tpd": 938.0,
+     "managed_pct": 1.53,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Tasikmalaya",
+     "tpd": 798.0,
+     "managed_pct": 0.96,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bandung Barat",
+     "tpd": 763.0,
+     "managed_pct": 6.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Bogor",
+     "tpd": 755.0,
+     "managed_pct": 25.32,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Subang",
+     "tpd": 660.0,
+     "managed_pct": 3.63,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ciamis",
+     "tpd": 501.0,
+     "managed_pct": 80.17,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sumedang",
+     "tpd": 491.0,
+     "managed_pct": 14.32,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kuningan",
+     "tpd": 486.0,
+     "managed_pct": 12.11,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Purwakarta",
+     "tpd": 420.0,
+     "managed_pct": 7.46,
+     "tpa_type": null
+    },
+    {
+     "city": "Kota Tasikmalaya",
+     "tpd": 333.0,
+     "managed_pct": 17.71,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Cimahi",
+     "tpd": 234.0,
+     "managed_pct": 49.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Cirebon",
+     "tpd": 216.0,
+     "managed_pct": 6.03,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Sukabumi",
+     "tpd": 186.0,
+     "managed_pct": 14.23,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pangandaran",
+     "tpd": 178.0,
+     "managed_pct": 36.53,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Banjar",
+     "tpd": 84.0,
+     "managed_pct": 89.37,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Jawa Timur",
+   "tpd": 18076.0,
+   "annual_ton": 6597740.0,
+   "managed_pct": 49.78,
+   "bsu_active": 4502,
+   "bsi_active": 47,
+   "city_count": 38,
+   "tpa_types": {
+    "Sanitary Landfill": 1,
+    "Controlled Landfill": 18,
+    "Open Dumping": 16,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kota Surabaya",
+     "tpd": 1811.0,
+     "managed_pct": 98.26,
+     "tpa_type": "Sanitary Landfill"
+    },
+    {
+     "city": "Kabupaten Malang",
+     "tpd": 1094.0,
+     "managed_pct": 48.88,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Jember",
+     "tpd": 1046.0,
+     "managed_pct": 1.89,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sidoarjo",
+     "tpd": 892.0,
+     "managed_pct": 90.3,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Banyuwangi",
+     "tpd": 839.0,
+     "managed_pct": 47.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pasuruan",
+     "tpd": 834.0,
+     "managed_pct": 30.61,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Nganjuk",
+     "tpd": 744.0,
+     "managed_pct": 49.42,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Malang",
+     "tpd": 731.0,
+     "managed_pct": 99.11,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kediri",
+     "tpd": 677.0,
+     "managed_pct": 59.8,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lamongan",
+     "tpd": 555.0,
+     "managed_pct": 35.31,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lumajang",
+     "tpd": 553.0,
+     "managed_pct": 58.36,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Jombang",
+     "tpd": 531.0,
+     "managed_pct": 69.36,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tuban",
+     "tpd": 529.0,
+     "managed_pct": 66.37,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Probolinggo",
+     "tpd": 477.0,
+     "managed_pct": 4.32,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tulungagung",
+     "tpd": 455.0,
+     "managed_pct": 7.97,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mojokerto",
+     "tpd": 450.0,
+     "managed_pct": 53.1,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bangkalan",
+     "tpd": 418.0,
+     "managed_pct": 22.74,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Blitar",
+     "tpd": 417.0,
+     "managed_pct": 2.65,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Gresik",
+     "tpd": 401.0,
+     "managed_pct": 75.42,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Ponorogo",
+     "tpd": 391.0,
+     "managed_pct": 28.7,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ngawi",
+     "tpd": 372.0,
+     "managed_pct": 27.46,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bojonegoro",
+     "tpd": 368.0,
+     "managed_pct": 31.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumenep",
+     "tpd": 361.0,
+     "managed_pct": 17.3,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Bondowoso",
+     "tpd": 315.0,
+     "managed_pct": 0.13,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Trenggalek",
+     "tpd": 302.0,
+     "managed_pct": 52.83,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pacitan",
+     "tpd": 300.0,
+     "managed_pct": 31.44,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Madiun",
+     "tpd": 295.0,
+     "managed_pct": 61.23,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pamekasan",
+     "tpd": 281.0,
+     "managed_pct": 61.23,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Magetan",
+     "tpd": 277.0,
+     "managed_pct": 70.62,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Situbondo",
+     "tpd": 257.0,
+     "managed_pct": 72.69,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sampang",
+     "tpd": 241.0,
+     "managed_pct": 10.58,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Kediri",
+     "tpd": 182.0,
+     "managed_pct": 8.43,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pasuruan",
+     "tpd": 149.0,
+     "managed_pct": 92.82,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Probolinggo",
+     "tpd": 122.0,
+     "managed_pct": 22.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Batu",
+     "tpd": 122.0,
+     "managed_pct": 59.66,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Madiun",
+     "tpd": 111.0,
+     "managed_pct": 11.21,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Mojokerto",
+     "tpd": 99.0,
+     "managed_pct": 13.17,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Blitar",
+     "tpd": 77.0,
+     "managed_pct": 97.7,
+     "tpa_type": null
+    }
+   ]
+  },
+  {
+   "province": "Jawa Tengah",
+   "tpd": 17117.0,
+   "annual_ton": 6247705.0,
+   "managed_pct": 26.68,
+   "bsu_active": 4922,
+   "bsi_active": 29,
+   "city_count": 34,
+   "tpa_types": {
+    "Open Dumping": 28,
+    "Controlled Landfill": 6
+   },
+   "cities": [
+    {
+     "city": "Kota Semarang",
+     "tpd": 1190.0,
+     "managed_pct": 8.27,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Brebes",
+     "tpd": 1033.0,
+     "managed_pct": 2.32,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Cilacap",
+     "tpd": 964.0,
+     "managed_pct": 18.39,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Grobogan",
+     "tpd": 859.0,
+     "managed_pct": 52.5,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Banyumas",
+     "tpd": 731.0,
+     "managed_pct": 70.6,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kebumen",
+     "tpd": 699.0,
+     "managed_pct": 36.5,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pati",
+     "tpd": 691.0,
+     "managed_pct": 16.9,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Magelang",
+     "tpd": 671.0,
+     "managed_pct": 54.21,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tegal",
+     "tpd": 662.0,
+     "managed_pct": 11.22,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Klaten",
+     "tpd": 650.0,
+     "managed_pct": 25.61,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Demak",
+     "tpd": 626.0,
+     "managed_pct": 29.82,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Semarang",
+     "tpd": 544.0,
+     "managed_pct": 13.07,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Purbalingga",
+     "tpd": 524.0,
+     "managed_pct": 30.66,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Batang",
+     "tpd": 472.0,
+     "managed_pct": 5.02,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pemalang",
+     "tpd": 468.0,
+     "managed_pct": 33.92,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kudus",
+     "tpd": 440.0,
+     "managed_pct": 29.59,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kendal",
+     "tpd": 437.0,
+     "managed_pct": 2.81,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Jepara",
+     "tpd": 433.0,
+     "managed_pct": 55.41,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Banjarnegara",
+     "tpd": 429.0,
+     "managed_pct": 24.29,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Wonogiri",
+     "tpd": 422.0,
+     "managed_pct": 6.2,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Temanggung",
+     "tpd": 411.0,
+     "managed_pct": 32.28,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pekalongan",
+     "tpd": 403.0,
+     "managed_pct": 26.33,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sragen",
+     "tpd": 402.0,
+     "managed_pct": 17.64,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Blora",
+     "tpd": 402.0,
+     "managed_pct": 23.79,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Karanganyar",
+     "tpd": 382.0,
+     "managed_pct": 2.65,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Wonosobo",
+     "tpd": 368.0,
+     "managed_pct": 69.7,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sukoharjo",
+     "tpd": 367.0,
+     "managed_pct": 16.3,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Purworejo",
+     "tpd": 324.0,
+     "managed_pct": 73.21,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Boyolali",
+     "tpd": 301.0,
+     "managed_pct": 13.26,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Rembang",
+     "tpd": 273.0,
+     "managed_pct": 14.28,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tegal",
+     "tpd": 177.0,
+     "managed_pct": 32.06,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pekalongan",
+     "tpd": 162.0,
+     "managed_pct": 39.85,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Salatiga",
+     "tpd": 115.0,
+     "managed_pct": 30.78,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Magelang",
+     "tpd": 85.0,
+     "managed_pct": 7.02,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "DKI Jakarta",
+   "tpd": 8702.0,
+   "annual_ton": 3176230.0,
+   "managed_pct": 20.33,
+   "bsu_active": 2402,
+   "bsi_active": 6,
+   "city_count": 6,
+   "tpa_types": {
+    "Open Dumping": 6
+   },
+   "cities": [
+    {
+     "city": "Kota Jakarta Timur",
+     "tpd": 2455.0,
+     "managed_pct": 16.28,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Jakarta Selatan",
+     "tpd": 2005.0,
+     "managed_pct": 19.97,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Jakarta Barat",
+     "tpd": 1943.0,
+     "managed_pct": 25.94,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Jakarta Utara",
+     "tpd": 1411.0,
+     "managed_pct": 21.49,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Jakarta Pusat",
+     "tpd": 858.0,
+     "managed_pct": 17.68,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Seribu",
+     "tpd": 30.0,
+     "managed_pct": 32.73,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Banten",
+   "tpd": 8289.0,
+   "annual_ton": 3025485.0,
+   "managed_pct": 17.94,
+   "bsu_active": 760,
+   "bsi_active": 9,
+   "city_count": 8,
+   "tpa_types": {
+    "Open Dumping": 6,
+    "Tidak memiliki TPA": 1,
+    "Controlled Landfill": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Tangerang",
+     "tpd": 2663.0,
+     "managed_pct": 4.38,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tangerang",
+     "tpd": 1370.0,
+     "managed_pct": 11.09,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Serang",
+     "tpd": 1191.0,
+     "managed_pct": 0.99,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kota Tangerang Selatan",
+     "tpd": 1029.0,
+     "managed_pct": 58.46,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lebak",
+     "tpd": 613.0,
+     "managed_pct": 22.93,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pandeglang",
+     "tpd": 566.0,
+     "managed_pct": 2.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Serang",
+     "tpd": 521.0,
+     "managed_pct": 79.9,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Cilegon",
+     "tpd": 336.0,
+     "managed_pct": 9.4,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sumatera Utara",
+   "tpd": 8279.0,
+   "annual_ton": 3021835.0,
+   "managed_pct": 22.0,
+   "bsu_active": 141,
+   "bsi_active": 28,
+   "city_count": 32,
+   "tpa_types": {
+    "Sanitary Landfill": 1,
+    "Controlled Landfill": 4,
+    "Open Dumping": 24,
+    "Tidak memiliki TPA": 2
+   },
+   "cities": [
+    {
+     "city": "Kota Medan",
+     "tpd": 1740.0,
+     "managed_pct": 71.37,
+     "tpa_type": "Sanitary Landfill"
+    },
+    {
+     "city": "Kabupaten Deli Serdang",
+     "tpd": 1024.0,
+     "managed_pct": 22.9,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Langkat",
+     "tpd": 763.0,
+     "managed_pct": 0.07,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Simalungun",
+     "tpd": 518.0,
+     "managed_pct": 0.31,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Asahan",
+     "tpd": 407.0,
+     "managed_pct": 5.63,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Serdang Bedagai",
+     "tpd": 279.0,
+     "managed_pct": 0.01,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Karo",
+     "tpd": 277.0,
+     "managed_pct": 0.25,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Labuhan Batu",
+     "tpd": 260.0,
+     "managed_pct": 3.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mandailing Natal",
+     "tpd": 199.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tapanuli Tengah",
+     "tpd": 197.0,
+     "managed_pct": 0.1,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Nias Selatan",
+     "tpd": 195.0,
+     "managed_pct": 0.81,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Padang Lawas",
+     "tpd": 193.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Batu Bara",
+     "tpd": 184.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Padangsidimpuan",
+     "tpd": 165.0,
+     "managed_pct": 15.78,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Dairi",
+     "tpd": 165.0,
+     "managed_pct": 1.51,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tapanuli Selatan",
+     "tpd": 161.0,
+     "managed_pct": 0.17,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pematang Siantar",
+     "tpd": 161.0,
+     "managed_pct": 7.07,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Labuhan Batu Utara",
+     "tpd": 160.0,
+     "managed_pct": 3.46,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Binjai",
+     "tpd": 154.0,
+     "managed_pct": 21.43,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tapanuli Utara",
+     "tpd": 132.0,
+     "managed_pct": 0.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Labuhan Batu Selatan",
+     "tpd": 132.0,
+     "managed_pct": 5.74,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tebing Tinggi",
+     "tpd": 128.0,
+     "managed_pct": 96.91,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Toba Samosir",
+     "tpd": 108.0,
+     "managed_pct": 0.48,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Humbang Hasundutan",
+     "tpd": 104.0,
+     "managed_pct": 37.89,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Gunungsitoli",
+     "tpd": 97.0,
+     "managed_pct": 0.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tanjung Balai",
+     "tpd": 94.0,
+     "managed_pct": 3.81,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Nias Utara",
+     "tpd": 63.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Nias",
+     "tpd": 59.0,
+     "managed_pct": 0.59,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Samosir",
+     "tpd": 57.0,
+     "managed_pct": 87.1,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Sibolga",
+     "tpd": 41.0,
+     "managed_pct": 0.65,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Nias Barat",
+     "tpd": 39.0,
+     "managed_pct": 0.25,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Pakpak Bharat",
+     "tpd": 23.0,
+     "managed_pct": 13.84,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sulawesi Selatan",
+   "tpd": 4943.0,
+   "annual_ton": 1804195.0,
+   "managed_pct": 32.6,
+   "bsu_active": 773,
+   "bsi_active": 20,
+   "city_count": 24,
+   "tpa_types": {
+    "Open Dumping": 10,
+    "Controlled Landfill": 13
+   },
+   "cities": [
+    {
+     "city": "Kota Makassar",
+     "tpd": 1034.0,
+     "managed_pct": 7.84,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bone",
+     "tpd": 414.0,
+     "managed_pct": 73.1,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Gowa",
+     "tpd": 403.0,
+     "managed_pct": 0.25,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pinrang",
+     "tpd": 239.0,
+     "managed_pct": 66.8,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Jeneponto",
+     "tpd": 212.0,
+     "managed_pct": 0.08,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Maros",
+     "tpd": 207.0,
+     "managed_pct": 52.54,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Wajo",
+     "tpd": 205.0,
+     "managed_pct": 58.75,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bulukumba",
+     "tpd": 192.0,
+     "managed_pct": 22.1,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Luwu",
+     "tpd": 192.0,
+     "managed_pct": 0.1,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Luwu Utara",
+     "tpd": 167.0,
+     "managed_pct": 1.18,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sidenreng Rappang",
+     "tpd": 165.0,
+     "managed_pct": 71.49,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Luwu Timur",
+     "tpd": 162.0,
+     "managed_pct": 79.15,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Takalar",
+     "tpd": 159.0,
+     "managed_pct": 1.07,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pangkajene Kepulauan",
+     "tpd": 145.0,
+     "managed_pct": 52.74,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sinjai",
+     "tpd": 138.0,
+     "managed_pct": 9.42,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Toraja Utara",
+     "tpd": 133.0,
+     "managed_pct": 35.04,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tana Toraja",
+     "tpd": 129.0,
+     "managed_pct": 66.11,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Soppeng",
+     "tpd": 121.0,
+     "managed_pct": 70.96,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bantaeng",
+     "tpd": 109.0,
+     "managed_pct": 55.63,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Enrekang",
+     "tpd": 93.0,
+     "managed_pct": 43.48,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Palopo",
+     "tpd": 91.0,
+     "managed_pct": 5.69,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Parepare",
+     "tpd": 82.0,
+     "managed_pct": 98.57,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Barru",
+     "tpd": 79.0,
+     "managed_pct": 63.28,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kepulauan Selayar",
+     "tpd": 72.0,
+     "managed_pct": 1.45,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Lampung",
+   "tpd": 4667.0,
+   "annual_ton": 1703455.0,
+   "managed_pct": 22.51,
+   "bsu_active": 151,
+   "bsi_active": 11,
+   "city_count": 15,
+   "tpa_types": {
+    "Controlled Landfill": 6,
+    "Open Dumping": 9
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Lampung Selatan",
+     "tpd": 787.0,
+     "managed_pct": 90.77,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Bandar Lampung",
+     "tpd": 700.0,
+     "managed_pct": 7.3,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lampung Tengah",
+     "tpd": 694.0,
+     "managed_pct": 9.79,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lampung Timur",
+     "tpd": 571.0,
+     "managed_pct": 4.66,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tanggamus",
+     "tpd": 374.0,
+     "managed_pct": 12.0,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lampung Utara",
+     "tpd": 267.0,
+     "managed_pct": 8.11,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Way Kanan",
+     "tpd": 198.0,
+     "managed_pct": 12.32,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pesawaran",
+     "tpd": 198.0,
+     "managed_pct": 7.11,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tulang Bawang",
+     "tpd": 180.0,
+     "managed_pct": 10.13,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pringsewu",
+     "tpd": 175.0,
+     "managed_pct": 7.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lampung Barat",
+     "tpd": 126.0,
+     "managed_pct": 28.1,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tulang Bawang Barat",
+     "tpd": 118.0,
+     "managed_pct": 3.27,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Metro",
+     "tpd": 112.0,
+     "managed_pct": 11.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mesuji",
+     "tpd": 98.0,
+     "managed_pct": 0.86,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pesisir Barat",
+     "tpd": 69.0,
+     "managed_pct": 0.4,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sumatera Selatan",
+   "tpd": 4400.0,
+   "annual_ton": 1606000.0,
+   "managed_pct": 21.75,
+   "bsu_active": 165,
+   "bsi_active": 11,
+   "city_count": 17,
+   "tpa_types": {
+    "Open Dumping": 10,
+    "Controlled Landfill": 6
+   },
+   "cities": [
+    {
+     "city": "Kota Palembang",
+     "tpd": 1261.0,
+     "managed_pct": 21.18,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Banyuasin",
+     "tpd": 533.0,
+     "managed_pct": 0.06,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ogan Komering Ilir",
+     "tpd": 324.0,
+     "managed_pct": 5.4,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Ogan Komering Ulu Timur",
+     "tpd": 278.0,
+     "managed_pct": 48.51,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Musi Banyuasin",
+     "tpd": 270.0,
+     "managed_pct": 38.75,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Muara Enim",
+     "tpd": 238.0,
+     "managed_pct": 51.62,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lahat",
+     "tpd": 180.0,
+     "managed_pct": 58.37,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Ogan Ilir",
+     "tpd": 178.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Musi Rawas",
+     "tpd": 172.0,
+     "managed_pct": 20.06,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ogan Komering Ulu Selatan",
+     "tpd": 169.0,
+     "managed_pct": 54.76,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Lubuklinggau",
+     "tpd": 161.0,
+     "managed_pct": 0.02,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ogan Komering Ulu",
+     "tpd": 156.0,
+     "managed_pct": 0.08,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Empat Lawang",
+     "tpd": 135.0,
+     "managed_pct": 0.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Prabumulih",
+     "tpd": 102.0,
+     "managed_pct": 21.86,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Penukal Abab Lematang Ilir",
+     "tpd": 84.0,
+     "managed_pct": 4.17,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Musi Rawas Utara",
+     "tpd": 81.0,
+     "managed_pct": 1.84,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pagar Alam",
+     "tpd": 78.0,
+     "managed_pct": 62.73,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Riau",
+   "tpd": 3817.0,
+   "annual_ton": 1393205.0,
+   "managed_pct": 15.79,
+   "bsu_active": 119,
+   "bsi_active": 20,
+   "city_count": 12,
+   "tpa_types": {
+    "Open Dumping": 8,
+    "Controlled Landfill": 3
+   },
+   "cities": [
+    {
+     "city": "Kota Pekanbaru",
+     "tpd": 1051.0,
+     "managed_pct": 22.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kampar",
+     "tpd": 539.0,
+     "managed_pct": 8.84,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Indragiri Hilir",
+     "tpd": 348.0,
+     "managed_pct": 18.71,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Rokan Hilir",
+     "tpd": 347.0,
+     "managed_pct": 16.06,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Rokan Hulu",
+     "tpd": 283.0,
+     "managed_pct": 7.11,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bengkalis",
+     "tpd": 273.0,
+     "managed_pct": 17.88,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Siak",
+     "tpd": 198.0,
+     "managed_pct": 0.67,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Indragiri Hulu",
+     "tpd": 195.0,
+     "managed_pct": 25.01,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Dumai",
+     "tpd": 178.0,
+     "managed_pct": 22.92,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pelalawan",
+     "tpd": 174.0,
+     "managed_pct": 2.49,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kuantan Singingi",
+     "tpd": 146.0,
+     "managed_pct": 25.34,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kepulauan Meranti",
+     "tpd": 85.0,
+     "managed_pct": 1.74,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Bali",
+   "tpd": 3795.0,
+   "annual_ton": 1385175.0,
+   "managed_pct": 19.14,
+   "bsu_active": 1002,
+   "bsi_active": 17,
+   "city_count": 9,
+   "tpa_types": {
+    "Open Dumping": 9
+   },
+   "cities": [
+    {
+     "city": "Kota Denpasar",
+     "tpd": 1033.0,
+     "managed_pct": 10.73,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Badung",
+     "tpd": 876.0,
+     "managed_pct": 17.03,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Gianyar",
+     "tpd": 562.0,
+     "managed_pct": 30.67,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buleleng",
+     "tpd": 414.0,
+     "managed_pct": 12.68,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Karangasem",
+     "tpd": 281.0,
+     "managed_pct": 23.48,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tabanan",
+     "tpd": 239.0,
+     "managed_pct": 9.39,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Jembrana",
+     "tpd": 164.0,
+     "managed_pct": 34.59,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bangli",
+     "tpd": 114.0,
+     "managed_pct": 27.45,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Klungkung",
+     "tpd": 112.0,
+     "managed_pct": 58.13,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sumatera Barat",
+   "tpd": 2815.0,
+   "annual_ton": 1027475.0,
+   "managed_pct": 44.22,
+   "bsu_active": 264,
+   "bsi_active": 16,
+   "city_count": 19,
+   "tpa_types": {
+    "Controlled Landfill": 8,
+    "Open Dumping": 6,
+    "Tidak memiliki TPA": 3
+   },
+   "cities": [
+    {
+     "city": "Kota Padang",
+     "tpd": 669.0,
+     "managed_pct": 98.94,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Padang Pariaman",
+     "tpd": 248.0,
+     "managed_pct": 9.81,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Agam",
+     "tpd": 232.0,
+     "managed_pct": 33.79,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pasaman Barat",
+     "tpd": 185.0,
+     "managed_pct": 5.14,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lima Puluh Kota",
+     "tpd": 164.0,
+     "managed_pct": 11.3,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Solok",
+     "tpd": 164.0,
+     "managed_pct": 26.92,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pesisir Selatan",
+     "tpd": 162.0,
+     "managed_pct": 28.07,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Bukittinggi",
+     "tpd": 136.0,
+     "managed_pct": 14.11,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Tanah Datar",
+     "tpd": 131.0,
+     "managed_pct": 58.96,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Pasaman",
+     "tpd": 127.0,
+     "managed_pct": 21.93,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Dharmasraya",
+     "tpd": 122.0,
+     "managed_pct": 24.47,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Sijunjung",
+     "tpd": 101.0,
+     "managed_pct": 47.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Payakumbuh",
+     "tpd": 98.0,
+     "managed_pct": 20.77,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Solok Selatan",
+     "tpd": 67.0,
+     "managed_pct": 27.7,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Solok",
+     "tpd": 59.0,
+     "managed_pct": 84.25,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Padang Panjang",
+     "tpd": 51.0,
+     "managed_pct": 80.97,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Pariaman",
+     "tpd": 41.0,
+     "managed_pct": 25.66,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Mentawai",
+     "tpd": 39.0,
+     "managed_pct": 4.52,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kota Sawah Lunto",
+     "tpd": 19.0,
+     "managed_pct": 93.21,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Kalimantan Barat",
+   "tpd": 2781.0,
+   "annual_ton": 1015065.0,
+   "managed_pct": 5.02,
+   "bsu_active": 41,
+   "bsi_active": 2,
+   "city_count": 14,
+   "tpa_types": {
+    "Open Dumping": 14
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Kubu Raya",
+     "tpd": 443.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pontianak",
+     "tpd": 412.0,
+     "managed_pct": 25.19,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sambas",
+     "tpd": 329.0,
+     "managed_pct": 2.07,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ketapang",
+     "tpd": 296.0,
+     "managed_pct": 0.64,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sanggau",
+     "tpd": 254.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sintang",
+     "tpd": 217.0,
+     "managed_pct": 3.4,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Landak",
+     "tpd": 166.0,
+     "managed_pct": 0.45,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bengkayang",
+     "tpd": 120.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kapuas Hulu",
+     "tpd": 110.0,
+     "managed_pct": 0.91,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Melawi",
+     "tpd": 97.0,
+     "managed_pct": 5.78,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Singkawang",
+     "tpd": 97.0,
+     "managed_pct": 11.87,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sekadau",
+     "tpd": 90.0,
+     "managed_pct": 1.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mempawah",
+     "tpd": 82.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kayong Utara",
+     "tpd": 68.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Nusa Tenggara Barat",
+   "tpd": 2544.0,
+   "annual_ton": 928560.0,
+   "managed_pct": 29.2,
+   "bsu_active": 124,
+   "bsi_active": 11,
+   "city_count": 10,
+   "tpa_types": {
+    "Controlled Landfill": 4,
+    "Open Dumping": 6
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Lombok Timur",
+     "tpd": 583.0,
+     "managed_pct": 25.31,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lombok Tengah",
+     "tpd": 451.0,
+     "managed_pct": 38.75,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lombok Barat",
+     "tpd": 305.0,
+     "managed_pct": 28.88,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Mataram",
+     "tpd": 305.0,
+     "managed_pct": 93.35,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sumbawa",
+     "tpd": 290.0,
+     "managed_pct": 3.09,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bima",
+     "tpd": 245.0,
+     "managed_pct": 1.47,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Dompu",
+     "tpd": 113.0,
+     "managed_pct": 1.15,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Lombok Utara",
+     "tpd": 105.0,
+     "managed_pct": 12.85,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Bima",
+     "tpd": 83.0,
+     "managed_pct": 15.14,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumbawa Barat",
+     "tpd": 64.0,
+     "managed_pct": 12.15,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Aceh",
+   "tpd": 2469.0,
+   "annual_ton": 901185.0,
+   "managed_pct": 16.92,
+   "bsu_active": 105,
+   "bsi_active": 10,
+   "city_count": 23,
+   "tpa_types": {
+    "Open Dumping": 17,
+    "Sanitary Landfill": 1,
+    "Controlled Landfill": 4
+   },
+   "cities": [
+    {
+     "city": "Kota Banda Aceh",
+     "tpd": 259.0,
+     "managed_pct": 2.63,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Utara",
+     "tpd": 253.0,
+     "managed_pct": 4.73,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Timur",
+     "tpd": 185.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bireuen",
+     "tpd": 181.0,
+     "managed_pct": 33.45,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pidie",
+     "tpd": 181.0,
+     "managed_pct": 12.34,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Besar",
+     "tpd": 149.0,
+     "managed_pct": 1.9,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Tamiang",
+     "tpd": 124.0,
+     "managed_pct": 28.12,
+     "tpa_type": "Sanitary Landfill"
+    },
+    {
+     "city": "Kabupaten Aceh Tengah",
+     "tpd": 121.0,
+     "managed_pct": 8.76,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Tenggara",
+     "tpd": 116.0,
+     "managed_pct": 28.36,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Barat",
+     "tpd": 105.0,
+     "managed_pct": 63.16,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Lhokseumawe",
+     "tpd": 102.0,
+     "managed_pct": 12.45,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Selatan",
+     "tpd": 97.0,
+     "managed_pct": 0.55,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Langsa",
+     "tpd": 92.0,
+     "managed_pct": 63.65,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Aceh Barat Daya",
+     "tpd": 78.0,
+     "managed_pct": 13.56,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Nagan Raya",
+     "tpd": 72.0,
+     "managed_pct": 73.23,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bener Meriah",
+     "tpd": 69.0,
+     "managed_pct": 13.82,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pidie Jaya",
+     "tpd": 66.0,
+     "managed_pct": 1.51,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Singkil",
+     "tpd": 55.0,
+     "managed_pct": 4.35,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Subulussalam",
+     "tpd": 53.0,
+     "managed_pct": 4.17,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Aceh Jaya",
+     "tpd": 51.0,
+     "managed_pct": 1.69,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Gayo Lues",
+     "tpd": 42.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Sabang",
+     "tpd": 18.0,
+     "managed_pct": 97.11,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Simeulue",
+     "tpd": 0.0,
+     "managed_pct": 13.0,
+     "tpa_type": null
+    }
+   ]
+  },
+  {
+   "province": "Nusa Tenggara Timur",
+   "tpd": 2340.0,
+   "annual_ton": 854100.0,
+   "managed_pct": 36.8,
+   "bsu_active": 23,
+   "bsi_active": 4,
+   "city_count": 22,
+   "tpa_types": {
+    "Open Dumping": 14,
+    "Tidak memiliki TPA": 5,
+    "Controlled Landfill": 3
+   },
+   "cities": [
+    {
+     "city": "Kota Kupang",
+     "tpd": 237.0,
+     "managed_pct": 13.32,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Timor Tengah Selatan",
+     "tpd": 196.0,
+     "managed_pct": 53.06,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kupang",
+     "tpd": 156.0,
+     "managed_pct": 52.32,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Sikka",
+     "tpd": 139.0,
+     "managed_pct": 23.14,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Manggarai",
+     "tpd": 136.0,
+     "managed_pct": 30.61,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumba Barat Daya",
+     "tpd": 129.0,
+     "managed_pct": 32.49,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Manggarai Barat",
+     "tpd": 118.0,
+     "managed_pct": 41.81,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Manggarai Timur",
+     "tpd": 118.0,
+     "managed_pct": 59.61,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Flores Timur",
+     "tpd": 117.0,
+     "managed_pct": 36.74,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ende",
+     "tpd": 114.0,
+     "managed_pct": 42.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumba Timur",
+     "tpd": 111.0,
+     "managed_pct": 22.33,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Timor Tengah Utara",
+     "tpd": 106.0,
+     "managed_pct": 49.06,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Belu",
+     "tpd": 93.0,
+     "managed_pct": 31.8,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Alor",
+     "tpd": 93.0,
+     "managed_pct": 25.17,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumba Barat",
+     "tpd": 78.0,
+     "managed_pct": 16.1,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Malaka",
+     "tpd": 77.0,
+     "managed_pct": 32.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Ngada",
+     "tpd": 70.0,
+     "managed_pct": 68.35,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Nagekeo",
+     "tpd": 66.0,
+     "managed_pct": 58.78,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Lembata",
+     "tpd": 61.0,
+     "managed_pct": 40.18,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Rote Ndao",
+     "tpd": 60.0,
+     "managed_pct": 30.13,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sumba Tengah",
+     "tpd": 37.0,
+     "managed_pct": 38.98,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Sabu Raijua",
+     "tpd": 28.0,
+     "managed_pct": 21.17,
+     "tpa_type": "Tidak memiliki TPA"
+    }
+   ]
+  },
+  {
+   "province": "Kalimantan Selatan",
+   "tpd": 2253.0,
+   "annual_ton": 822345.0,
+   "managed_pct": 33.21,
+   "bsu_active": 357,
+   "bsi_active": 17,
+   "city_count": 13,
+   "tpa_types": {
+    "Open Dumping": 6,
+    "Controlled Landfill": 7
+   },
+   "cities": [
+    {
+     "city": "Kota Banjarmasin",
+     "tpd": 477.0,
+     "managed_pct": 2.2,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Banjar",
+     "tpd": 365.0,
+     "managed_pct": 51.3,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Banjarbaru",
+     "tpd": 200.0,
+     "managed_pct": 10.97,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tanah Bumbu",
+     "tpd": 176.0,
+     "managed_pct": 73.16,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tanah Laut",
+     "tpd": 146.0,
+     "managed_pct": 28.56,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tabalong",
+     "tpd": 139.0,
+     "managed_pct": 66.31,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Hulu Sungai Tengah",
+     "tpd": 135.0,
+     "managed_pct": 52.0,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kota Baru",
+     "tpd": 132.0,
+     "managed_pct": 8.35,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Hulu Sungai Selatan",
+     "tpd": 119.0,
+     "managed_pct": 55.07,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Hulu Sungai Utara",
+     "tpd": 119.0,
+     "managed_pct": 33.69,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Barito Kuala",
+     "tpd": 100.0,
+     "managed_pct": 30.24,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tapin",
+     "tpd": 76.0,
+     "managed_pct": 3.77,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Balangan",
+     "tpd": 69.0,
+     "managed_pct": 66.68,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Kalimantan Timur",
+   "tpd": 2237.0,
+   "annual_ton": 816505.0,
+   "managed_pct": 33.67,
+   "bsu_active": 483,
+   "bsi_active": 9,
+   "city_count": 9,
+   "tpa_types": {
+    "Open Dumping": 5,
+    "Sanitary Landfill": 1,
+    "Controlled Landfill": 2,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kota Samarinda",
+     "tpd": 608.0,
+     "managed_pct": 0.36,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Balikpapan",
+     "tpd": 541.0,
+     "managed_pct": 99.46,
+     "tpa_type": "Sanitary Landfill"
+    },
+    {
+     "city": "Kabupaten Kutai Kartanegara",
+     "tpd": 373.0,
+     "managed_pct": 7.31,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kutai Timur",
+     "tpd": 224.0,
+     "managed_pct": 1.52,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Berau",
+     "tpd": 150.0,
+     "managed_pct": 10.86,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Paser",
+     "tpd": 128.0,
+     "managed_pct": 73.49,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Penajam Paser Utara",
+     "tpd": 101.0,
+     "managed_pct": 69.55,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kutai Barat",
+     "tpd": 93.0,
+     "managed_pct": 1.87,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mahakam Hulu",
+     "tpd": 19.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    }
+   ]
+  },
+  {
+   "province": "DI Yogyakarta",
+   "tpd": 1925.0,
+   "annual_ton": 702625.0,
+   "managed_pct": 39.1,
+   "bsu_active": 2101,
+   "bsi_active": 8,
+   "city_count": 5,
+   "tpa_types": {
+    "Controlled Landfill": 4,
+    "Open Dumping": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Sleman",
+     "tpd": 585.0,
+     "managed_pct": 22.24,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bantul",
+     "tpd": 422.0,
+     "managed_pct": 44.29,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Gunung Kidul",
+     "tpd": 369.0,
+     "managed_pct": 38.16,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Yogyakarta",
+     "tpd": 332.0,
+     "managed_pct": 56.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kulon Progo",
+     "tpd": 217.0,
+     "managed_pct": 49.3,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Jambi",
+   "tpd": 1895.0,
+   "annual_ton": 691675.0,
+   "managed_pct": 32.07,
+   "bsu_active": 84,
+   "bsi_active": 7,
+   "city_count": 11,
+   "tpa_types": {
+    "Controlled Landfill": 5,
+    "Open Dumping": 5
+   },
+   "cities": [
+    {
+     "city": "Kota Jambi",
+     "tpd": 447.0,
+     "managed_pct": 94.26,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Muaro Jambi",
+     "tpd": 214.0,
+     "managed_pct": 11.89,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bungo",
+     "tpd": 190.0,
+     "managed_pct": 26.33,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Merangin",
+     "tpd": 187.0,
+     "managed_pct": 0.2,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tanjung Jabung Barat",
+     "tpd": 167.0,
+     "managed_pct": 0.04,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tebo",
+     "tpd": 143.0,
+     "managed_pct": 32.82,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kerinci",
+     "tpd": 128.0,
+     "managed_pct": 38.91,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Batang Hari",
+     "tpd": 127.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sarolangun",
+     "tpd": 123.0,
+     "managed_pct": 0.93,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Tanjung Jabung Timur",
+     "tpd": 118.0,
+     "managed_pct": 0.34,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Sungai Penuh",
+     "tpd": 51.0,
+     "managed_pct": 23.75,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Kepulauan Riau",
+   "tpd": 1730.0,
+   "annual_ton": 631450.0,
+   "managed_pct": 11.88,
+   "bsu_active": 225,
+   "bsi_active": 6,
+   "city_count": 7,
+   "tpa_types": {
+    "Open Dumping": 4,
+    "Controlled Landfill": 2,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kota Batam",
+     "tpd": 1161.0,
+     "managed_pct": 5.45,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Karimun",
+     "tpd": 254.0,
+     "managed_pct": 10.01,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tanjung Pinang",
+     "tpd": 156.0,
+     "managed_pct": 29.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bintan",
+     "tpd": 60.0,
+     "managed_pct": 82.78,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lingga",
+     "tpd": 51.0,
+     "managed_pct": 38.68,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Natuna",
+     "tpd": 33.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Anambas",
+     "tpd": 15.0,
+     "managed_pct": 14.23,
+     "tpa_type": "Tidak memiliki TPA"
+    }
+   ]
+  },
+  {
+   "province": "Sulawesi Tengah",
+   "tpd": 1598.0,
+   "annual_ton": 583270.0,
+   "managed_pct": 28.55,
+   "bsu_active": 47,
+   "bsi_active": 7,
+   "city_count": 13,
+   "tpa_types": {
+    "Controlled Landfill": 6,
+    "Open Dumping": 5,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Parigi Moutong",
+     "tpd": 232.0,
+     "managed_pct": 12.93,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Palu",
+     "tpd": 218.0,
+     "managed_pct": 96.61,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Banggai",
+     "tpd": 189.0,
+     "managed_pct": 0.7,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Donggala",
+     "tpd": 157.0,
+     "managed_pct": 24.81,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Sigi",
+     "tpd": 139.0,
+     "managed_pct": 31.41,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Poso",
+     "tpd": 128.0,
+     "managed_pct": 30.09,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Toli-toli",
+     "tpd": 118.0,
+     "managed_pct": 2.03,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Morowali",
+     "tpd": 87.0,
+     "managed_pct": 89.72,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Tojo Una-una",
+     "tpd": 86.0,
+     "managed_pct": 11.88,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Buol",
+     "tpd": 77.0,
+     "managed_pct": 2.13,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Morowali Utara",
+     "tpd": 75.0,
+     "managed_pct": 0.39,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Banggai Kepulauan",
+     "tpd": 61.0,
+     "managed_pct": 0.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Banggai Laut",
+     "tpd": 31.0,
+     "managed_pct": 1.94,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sulawesi Utara",
+   "tpd": 1431.0,
+   "annual_ton": 522315.0,
+   "managed_pct": 9.11,
+   "bsu_active": 74,
+   "bsi_active": 11,
+   "city_count": 15,
+   "tpa_types": {
+    "Open Dumping": 10,
+    "Tidak memiliki TPA": 1,
+    "Controlled Landfill": 4
+   },
+   "cities": [
+    {
+     "city": "Kota Manado",
+     "tpd": 296.0,
+     "managed_pct": 4.57,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Minahasa",
+     "tpd": 177.0,
+     "managed_pct": 0.36,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Bitung",
+     "tpd": 129.0,
+     "managed_pct": 4.94,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bolaang Mongondow",
+     "tpd": 129.0,
+     "managed_pct": 0.89,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bolaang Mongondow Timur",
+     "tpd": 129.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Minahasa Utara",
+     "tpd": 120.0,
+     "managed_pct": 0.66,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Minahasa Selatan",
+     "tpd": 98.0,
+     "managed_pct": 3.06,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Kotamobagu",
+     "tpd": 65.0,
+     "managed_pct": 5.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Sangihe",
+     "tpd": 56.0,
+     "managed_pct": 46.19,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Tomohon",
+     "tpd": 52.0,
+     "managed_pct": 84.34,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Minahasa Tenggara",
+     "tpd": 48.0,
+     "managed_pct": 59.45,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kepulauan Talaud",
+     "tpd": 40.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bolaang Mongondow Utara",
+     "tpd": 34.0,
+     "managed_pct": 0.44,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bolaang Mongondow Selatan",
+     "tpd": 30.0,
+     "managed_pct": 10.45,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Siau Tagulandang Biaro",
+     "tpd": 28.0,
+     "managed_pct": 0.04,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Kalimantan Tengah",
+   "tpd": 1395.0,
+   "annual_ton": 509175.0,
+   "managed_pct": 20.75,
+   "bsu_active": 67,
+   "bsi_active": 10,
+   "city_count": 14,
+   "tpa_types": {
+    "Open Dumping": 9,
+    "Controlled Landfill": 5
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Kotawaringin Timur",
+     "tpd": 245.0,
+     "managed_pct": 2.67,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kapuas",
+     "tpd": 215.0,
+     "managed_pct": 11.54,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Palangka Raya",
+     "tpd": 162.0,
+     "managed_pct": 75.19,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kotawaringin Barat",
+     "tpd": 141.0,
+     "managed_pct": 69.67,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Seruyan",
+     "tpd": 87.0,
+     "managed_pct": 0.07,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Barito Timur",
+     "tpd": 73.0,
+     "managed_pct": 2.33,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pulang Pisau",
+     "tpd": 72.0,
+     "managed_pct": 0.9,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Barito Selatan",
+     "tpd": 68.0,
+     "managed_pct": 1.89,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Katingan",
+     "tpd": 68.0,
+     "managed_pct": 1.31,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Gunung Mas",
+     "tpd": 67.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Barito Utara",
+     "tpd": 65.0,
+     "managed_pct": 1.68,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Murung Raya",
+     "tpd": 62.0,
+     "managed_pct": 21.09,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Lamandau",
+     "tpd": 43.0,
+     "managed_pct": 1.12,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sukamara",
+     "tpd": 27.0,
+     "managed_pct": 69.58,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Sulawesi Tenggara",
+   "tpd": 1394.0,
+   "annual_ton": 508810.0,
+   "managed_pct": 26.2,
+   "bsu_active": 67,
+   "bsi_active": 6,
+   "city_count": 17,
+   "tpa_types": {
+    "Open Dumping": 7,
+    "Controlled Landfill": 6,
+    "Tidak memiliki TPA": 3
+   },
+   "cities": [
+    {
+     "city": "Kota Kendari",
+     "tpd": 189.0,
+     "managed_pct": 53.1,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Konawe Selatan",
+     "tpd": 163.0,
+     "managed_pct": 9.91,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Konawe",
+     "tpd": 133.0,
+     "managed_pct": 14.09,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Kolaka",
+     "tpd": 126.0,
+     "managed_pct": 65.4,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Muna",
+     "tpd": 114.0,
+     "managed_pct": 3.8,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bombana",
+     "tpd": 84.0,
+     "managed_pct": 25.35,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Baubau",
+     "tpd": 82.0,
+     "managed_pct": 98.77,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kolaka Utara",
+     "tpd": 72.0,
+     "managed_pct": 22.17,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Kolaka Timur",
+     "tpd": 65.0,
+     "managed_pct": 9.26,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Buton",
+     "tpd": 61.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buton Tengah",
+     "tpd": 60.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Wakatobi",
+     "tpd": 59.0,
+     "managed_pct": 32.04,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buton Selatan",
+     "tpd": 51.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Konawe Utara",
+     "tpd": 39.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buton Utara",
+     "tpd": 37.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Muna Barat",
+     "tpd": 37.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Konawe Kepulauan",
+     "tpd": 22.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    }
+   ]
+  },
+  {
+   "province": "Maluku",
+   "tpd": 1008.0,
+   "annual_ton": 367920.0,
+   "managed_pct": 1.93,
+   "bsu_active": 19,
+   "bsi_active": 1,
+   "city_count": 11,
+   "tpa_types": {
+    "Open Dumping": 10,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kota Ambon",
+     "tpd": 248.0,
+     "managed_pct": 4.41,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Maluku Tengah",
+     "tpd": 216.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Seram Bagian Barat",
+     "tpd": 109.0,
+     "managed_pct": 0.98,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buru",
+     "tpd": 71.0,
+     "managed_pct": 8.15,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Seram Bagian Timur",
+     "tpd": 70.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tanimbar",
+     "tpd": 65.0,
+     "managed_pct": 0.12,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Maluku Tenggara",
+     "tpd": 65.0,
+     "managed_pct": 0.77,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Aru",
+     "tpd": 56.0,
+     "managed_pct": 1.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Maluku Barat Daya",
+     "tpd": 38.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kota Tual",
+     "tpd": 37.0,
+     "managed_pct": 0.38,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Buru Selatan",
+     "tpd": 33.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Bengkulu",
+   "tpd": 1007.0,
+   "annual_ton": 367555.0,
+   "managed_pct": 15.55,
+   "bsu_active": 27,
+   "bsi_active": 6,
+   "city_count": 10,
+   "tpa_types": {
+    "Controlled Landfill": 1,
+    "Open Dumping": 6,
+    "Tidak memiliki TPA": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Bengkulu Utara",
+     "tpd": 186.0,
+     "managed_pct": 80.34,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Bengkulu",
+     "tpd": 159.0,
+     "managed_pct": 1.33,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Rejang Lebong",
+     "tpd": 144.0,
+     "managed_pct": 0.42,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Seluma",
+     "tpd": 108.0,
+     "managed_pct": 0.47,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Mukomuko",
+     "tpd": 101.0,
+     "managed_pct": 0.05,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bengkulu Selatan",
+     "tpd": 87.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepahiang",
+     "tpd": 62.0,
+     "managed_pct": 1.29,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bengkulu Tengah",
+     "tpd": 61.0,
+     "managed_pct": 1.57,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Kaur",
+     "tpd": 53.0,
+     "managed_pct": 3.94,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Lebong",
+     "tpd": 46.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Sulawesi Barat",
+   "tpd": 729.0,
+   "annual_ton": 266085.0,
+   "managed_pct": 8.1,
+   "bsu_active": 79,
+   "bsi_active": 4,
+   "city_count": 6,
+   "tpa_types": {
+    "Tidak memiliki TPA": 1,
+    "Open Dumping": 5
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Polewali Mandar",
+     "tpd": 246.0,
+     "managed_pct": 5.41,
+     "tpa_type": "Tidak memiliki TPA"
+    },
+    {
+     "city": "Kabupaten Mamuju",
+     "tpd": 149.0,
+     "managed_pct": 5.15,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Majene",
+     "tpd": 96.0,
+     "managed_pct": 1.04,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mamasa",
+     "tpd": 84.0,
+     "managed_pct": 0.29,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pasangkayu",
+     "tpd": 82.0,
+     "managed_pct": 20.59,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mamuju Tengah",
+     "tpd": 72.0,
+     "managed_pct": 27.71,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Maluku Utara",
+   "tpd": 690.0,
+   "annual_ton": 251850.0,
+   "managed_pct": 8.73,
+   "bsu_active": 12,
+   "bsi_active": 6,
+   "city_count": 10,
+   "tpa_types": {
+    "Open Dumping": 9,
+    "Controlled Landfill": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Halmahera Selatan",
+     "tpd": 129.0,
+     "managed_pct": 1.01,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Ternate",
+     "tpd": 105.0,
+     "managed_pct": 5.74,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Halmahera Utara",
+     "tpd": 103.0,
+     "managed_pct": 14.34,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Halmahera Barat",
+     "tpd": 70.0,
+     "managed_pct": 1.24,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Tidore Kepulauan",
+     "tpd": 61.0,
+     "managed_pct": 51.64,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Halmahera Tengah",
+     "tpd": 53.0,
+     "managed_pct": 4.64,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Sula",
+     "tpd": 53.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Halmahera Timur",
+     "tpd": 50.0,
+     "managed_pct": 4.68,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pulau Taliabu",
+     "tpd": 33.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pulau Morotai",
+     "tpd": 33.0,
+     "managed_pct": 3.01,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Papua Tengah",
+   "tpd": 685.0,
+   "annual_ton": 250025.0,
+   "managed_pct": 12.82,
+   "bsu_active": 0,
+   "bsi_active": 1,
+   "city_count": 8,
+   "tpa_types": {
+    "Open Dumping": 3
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Mimika",
+     "tpd": 197.0,
+     "managed_pct": 43.75,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Puncak Jaya",
+     "tpd": 118.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Intan Jaya",
+     "tpd": 72.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Nabire",
+     "tpd": 71.0,
+     "managed_pct": 2.25,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Dogiyai",
+     "tpd": 63.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Puncak",
+     "tpd": 61.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Deiyai",
+     "tpd": 53.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Paniai",
+     "tpd": 50.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Kepulauan Bangka Belitung",
+   "tpd": 684.0,
+   "annual_ton": 249660.0,
+   "managed_pct": 13.93,
+   "bsu_active": 29,
+   "bsi_active": 6,
+   "city_count": 7,
+   "tpa_types": {
+    "Open Dumping": 6,
+    "Controlled Landfill": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Bangka",
+     "tpd": 139.0,
+     "managed_pct": 7.12,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bangka Tengah",
+     "tpd": 116.0,
+     "managed_pct": 18.6,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kota Pangkal Pinang",
+     "tpd": 106.0,
+     "managed_pct": 4.94,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Belitung",
+     "tpd": 99.0,
+     "managed_pct": 0.89,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bangka Selatan",
+     "tpd": 86.0,
+     "managed_pct": 65.79,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bangka Barat",
+     "tpd": 85.0,
+     "managed_pct": 0.63,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Belitung Timur",
+     "tpd": 53.0,
+     "managed_pct": 1.08,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Papua Pegunungan",
+   "tpd": 586.0,
+   "annual_ton": 213890.0,
+   "managed_pct": 19.73,
+   "bsu_active": 71,
+   "bsi_active": 7,
+   "city_count": 8,
+   "tpa_types": {
+    "Open Dumping": 1,
+    "Controlled Landfill": 2
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Yahukimo",
+     "tpd": 149.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Jayawijaya",
+     "tpd": 113.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tolikara",
+     "tpd": 99.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Lanny Jaya",
+     "tpd": 83.0,
+     "managed_pct": 90.28,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Nduga",
+     "tpd": 45.0,
+     "managed_pct": 90.36,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Yalimo",
+     "tpd": 43.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Pegunungan Bintang",
+     "tpd": 33.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Mamberamo Tengah",
+     "tpd": 21.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    }
+   ]
+  },
+  {
+   "province": "Gorontalo",
+   "tpd": 576.0,
+   "annual_ton": 210240.0,
+   "managed_pct": 32.61,
+   "bsu_active": 11,
+   "bsi_active": 6,
+   "city_count": 6,
+   "tpa_types": {
+    "Controlled Landfill": 4,
+    "Open Dumping": 2
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Gorontalo",
+     "tpd": 169.0,
+     "managed_pct": 21.37,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kota Gorontalo",
+     "tpd": 143.0,
+     "managed_pct": 66.04,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Boalemo",
+     "tpd": 76.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Gorontalo Utara",
+     "tpd": 67.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Pohuwato",
+     "tpd": 64.0,
+     "managed_pct": 46.17,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Bone Bolango",
+     "tpd": 57.0,
+     "managed_pct": 48.65,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Papua",
+   "tpd": 468.0,
+   "annual_ton": 170820.0,
+   "managed_pct": 3.13,
+   "bsu_active": 3,
+   "bsi_active": 2,
+   "city_count": 8,
+   "tpa_types": {
+    "Open Dumping": 4
+   },
+   "cities": [
+    {
+     "city": "Kota Jayapura",
+     "tpd": 202.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Jayapura",
+     "tpd": 102.0,
+     "managed_pct": 4.84,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Biak Numfor",
+     "tpd": 60.0,
+     "managed_pct": 16.16,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Kepulauan Yapen",
+     "tpd": 46.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Sarmi",
+     "tpd": 17.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Mamberamo Raya",
+     "tpd": 16.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Waropen",
+     "tpd": 15.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Supiori",
+     "tpd": 10.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    }
+   ]
+  },
+  {
+   "province": "Kalimantan Utara",
+   "tpd": 359.0,
+   "annual_ton": 131035.0,
+   "managed_pct": 28.97,
+   "bsu_active": 12,
+   "bsi_active": 2,
+   "city_count": 5,
+   "tpa_types": {
+    "Open Dumping": 2,
+    "Controlled Landfill": 3
+   },
+   "cities": [
+    {
+     "city": "Kota Tarakan",
+     "tpd": 179.0,
+     "managed_pct": 17.88,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Bulungan",
+     "tpd": 88.0,
+     "managed_pct": 52.3,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Nunukan",
+     "tpd": 46.0,
+     "managed_pct": 37.89,
+     "tpa_type": "Controlled Landfill"
+    },
+    {
+     "city": "Kabupaten Malinau",
+     "tpd": 34.0,
+     "managed_pct": 0.97,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Tana Tidung",
+     "tpd": 12.0,
+     "managed_pct": 68.53,
+     "tpa_type": "Controlled Landfill"
+    }
+   ]
+  },
+  {
+   "province": "Papua Barat Daya",
+   "tpd": 310.0,
+   "annual_ton": 113150.0,
+   "managed_pct": 12.39,
+   "bsu_active": 20,
+   "bsi_active": 1,
+   "city_count": 6,
+   "tpa_types": {},
+   "cities": [
+    {
+     "city": "Kota Sorong",
+     "tpd": 172.0,
+     "managed_pct": 17.15,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Sorong",
+     "tpd": 52.0,
+     "managed_pct": 13.13,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Raja Ampat",
+     "tpd": 29.0,
+     "managed_pct": 7.2,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Sorong Selatan",
+     "tpd": 22.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Maybrat",
+     "tpd": 19.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Tambrauw",
+     "tpd": 16.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    }
+   ]
+  },
+  {
+   "province": "Papua Barat",
+   "tpd": 252.0,
+   "annual_ton": 91980.0,
+   "managed_pct": 0.05,
+   "bsu_active": 0,
+   "bsi_active": 1,
+   "city_count": 7,
+   "tpa_types": {},
+   "cities": [
+    {
+     "city": "Kabupaten Manokwari",
+     "tpd": 104.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Fakfak",
+     "tpd": 38.0,
+     "managed_pct": 0.32,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Teluk Bintuni",
+     "tpd": 36.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Kaimana",
+     "tpd": 26.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Teluk Wondama",
+     "tpd": 16.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Pegunungan Arfak",
+     "tpd": 16.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Manokwari Selatan",
+     "tpd": 16.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    }
+   ]
+  },
+  {
+   "province": "Papua Selatan",
+   "tpd": 244.0,
+   "annual_ton": 89060.0,
+   "managed_pct": 3.9,
+   "bsu_active": 1,
+   "bsi_active": 0,
+   "city_count": 4,
+   "tpa_types": {
+    "Open Dumping": 1
+   },
+   "cities": [
+    {
+     "city": "Kabupaten Merauke",
+     "tpd": 102.0,
+     "managed_pct": 9.26,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Asmat",
+     "tpd": 58.0,
+     "managed_pct": 0.0,
+     "tpa_type": "Open Dumping"
+    },
+    {
+     "city": "Kabupaten Mappi",
+     "tpd": 55.0,
+     "managed_pct": 0.0,
+     "tpa_type": null
+    },
+    {
+     "city": "Kabupaten Boven Digoel",
+     "tpd": 29.0,
+     "managed_pct": 0.28,
+     "tpa_type": null
+    }
+   ]
+  }
+ ]
+}

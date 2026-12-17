@@ -1,0 +1,298 @@
+[
+  {
+    "id": "klh-statistik-2024",
+    "scope": "national",
+    "year": "2024",
+    "name": {
+      "id": "Buku Statistik KLH/BPLH 2024",
+      "en": "KLH/BPLH Statistics Yearbook 2024"
+    },
+    "publisher": {
+      "id": "Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup",
+      "en": "Ministry of Environment / Environmental Control Agency"
+    },
+    "summary": {
+      "id": "Bab 3 memuat tabel nasional timbulan, jenis sampah, sisa makanan, pengurangan, dan daur ulang. Ringkasannya mencatat pengelolaan sampah 20,33 juta ton pada 2024, termasuk 4,07 juta ton yang didaur ulang.",
+      "en": "Chapter 3 provides national tables for waste generation, waste types, food waste, reduction, and recycling. Its summary records 20.33 million tonnes of waste managed in 2024, including 4.07 million tonnes recycled."
+    },
+    "note": {
+      "id": "Angka tahunan 2024. Gunakan sebagai konteks nasional, bukan pembanding langsung data harian SIPSN.",
+      "en": "Annual 2024 figures. Use as national context, not as a direct comparison with SIPSN's daily data."
+    },
+    "figures": [
+      {
+        "value": 20.33,
+        "unit": {
+          "id": "juta ton",
+          "en": "million tonnes"
+        },
+        "label": {
+          "id": "Sampah dikelola 2024",
+          "en": "Waste managed in 2024"
+        }
+      },
+      {
+        "value": 4.07,
+        "unit": {
+          "id": "juta ton",
+          "en": "million tonnes"
+        },
+        "label": {
+          "id": "Didaur ulang 2024",
+          "en": "Recycled in 2024"
+        }
+      }
+    ],
+    "license": {
+      "id": "Publikasi pemerintah",
+      "en": "Government publication"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Unduh PDF",
+          "en": "Download PDF"
+        },
+        "url": "https://kemenlh.go.id/dashboard/public/storage/publications/1hxMcuDg2lS4Jmzj7WLrv5C7DFanJRSeBdlmKJsq.pdf"
+      }
+    ]
+  },
+  {
+    "id": "sipsn",
+    "scope": "national",
+    "name": {
+      "id": "SIPSN — Sistem Informasi Pengelolaan Sampah Nasional",
+      "en": "SIPSN — National Waste Management Information System"
+    },
+    "publisher": {
+      "id": "Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup",
+      "en": "Ministry of Environment / Environmental Control Agency"
+    },
+    "summary": {
+      "id": "Data per kabupaten/kota: timbulan, sampah terkelola, TPA, BSU/BSI, status RIPS, dan verifikasi lapangan. Aplikasi memakai snapshot yang di-scrape dari situs ini.",
+      "en": "District/city-level data: waste generation, managed waste, landfills, BSU/BSI, RIPS status, and field verification. The app uses a snapshot scraped from this site."
+    },
+    "note": {
+      "id": "Situs resmi: sampahnasional.kemenlh.go.id. Data berasal dari pelaporan daerah, bukan survei independen. Pejabat KLH/BPLH menyebut masih ada kesenjangan cukup besar dengan kondisi lapangan; total nasional antartahun di media juga sangat bervariasi. Pakai untuk tren dan proporsi, bukan angka mutlak.",
+      "en": "Official site: sampahnasional.kemenlh.go.id. Data comes from local government reporting, not an independent survey. KLH/BPLH officials acknowledge a sizable gap with field conditions, and national totals reported in the media vary widely between years. Use it for trends and proportions, not absolute figures."
+    },
+    "license": {
+      "id": "Data publik pemerintah",
+      "en": "Public government data"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Buka SIPSN",
+          "en": "Open SIPSN"
+        },
+        "url": "https://sampahnasional.kemenlh.go.id/"
+      }
+    ]
+  },
+  {
+    "id": "bps-living-environment",
+    "scope": "national",
+    "year": "2025/2026",
+    "name": {
+      "id": "BPS — Statistik Lingkungan Hidup Indonesia",
+      "en": "BPS — Statistics of the Indonesian Environment"
+    },
+    "publisher": {
+      "id": "Badan Pusat Statistik (BPS)",
+      "en": "Statistics Indonesia (BPS)"
+    },
+    "summary": {
+      "id": "Publikasi tahunan BPS yang terbit sejak 1982. Edisi 2025 dirilis 28 November 2025; edisi 2026 juga muncul di pencarian.",
+      "en": "BPS's annual publication, published since 1982. The 2025 edition was released on 28 November 2025; a 2026 edition also appears in search results."
+    },
+    "note": {
+      "id": "Cari judul 'Statistik Lingkungan Hidup Indonesia' di katalog publikasi BPS untuk edisi terbaru.",
+      "en": "Search for 'Statistik Lingkungan Hidup Indonesia' in the BPS publication catalogue for the latest edition."
+    },
+    "license": {
+      "id": "Publikasi statistik resmi",
+      "en": "Official statistical publication"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Katalog BPS",
+          "en": "BPS catalogue"
+        },
+        "url": "https://www.bps.go.id/"
+      }
+    ]
+  },
+  {
+    "id": "adipura-2025",
+    "scope": "national",
+    "year": "2025",
+    "name": {
+      "id": "Penilaian Adipura 2025",
+      "en": "Adipura Assessment 2025"
+    },
+    "publisher": {
+      "id": "Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup",
+      "en": "Ministry of Environment / Environmental Control Agency"
+    },
+    "summary": {
+      "id": "Kinerja pengelolaan sampah 420 kabupaten/kota se-Indonesia untuk periode Januari–Desember 2025. Berguna untuk memprioritaskan kota target.",
+      "en": "Waste management performance of 420 districts/cities across Indonesia for January–December 2025. Useful for prioritising target cities."
+    },
+    "license": {
+      "id": "Berita resmi pemerintah",
+      "en": "Official government news"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Baca berita resmi",
+          "en": "Read official news"
+        },
+        "url": "https://kemenlh.go.id/news/detail/klhbplh-tetapkan-hasil-penilaian-kinerja-pengelolaan-sampah-kabupatenkota-tahun-2025"
+      }
+    ]
+  },
+  {
+    "id": "dpr-regulation-review",
+    "scope": "national",
+    "year": "2025",
+    "name": {
+      "id": "Kajian DPR — Konteks regulasi pengelolaan sampah",
+      "en": "DPR Review — Waste management regulation context"
+    },
+    "publisher": {
+      "id": "Pusat Analisis Keparlemenan DPR RI",
+      "en": "DPR RI Parliamentary Analysis Centre"
+    },
+    "summary": {
+      "id": "Merangkum dasar hukum pengelolaan sampah, termasuk PP 81/2012 dan Permen LHK 75/2019.",
+      "en": "Summarises the legal basis for waste management, including PP 81/2012 and Permen LHK 75/2019."
+    },
+    "note": {
+      "id": "Aturan pemilahan harian (kategori tempat sampah, jadwal angkut) ditetapkan pemda dan dinas lingkungan hidup setempat. Belum ada link terverifikasi untuk aturan per kota; perlu dicari per kota target.",
+      "en": "Daily sorting rules (bin categories, collection schedules) are set by local governments and environmental agencies. No verified link exists for each city yet; it must be researched per target city."
+    },
+    "license": {
+      "id": "Kajian publik DPR",
+      "en": "Public DPR review"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Unduh PDF",
+          "en": "Download PDF"
+        },
+        "url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-16-II-P3DI-Agustus-2025-2425.pdf"
+      }
+    ]
+  },
+  {
+    "id": "world-bank-what-a-waste-3",
+    "scope": "international",
+    "name": {
+      "id": "World Bank — What a Waste 3.0",
+      "en": "World Bank — What a Waste 3.0"
+    },
+    "publisher": {
+      "id": "World Bank",
+      "en": "World Bank"
+    },
+    "summary": {
+      "id": "Database lintas negara: 217 negara dan 262 kota, mencakup timbulan, komposisi, pengumpulan, pengolahan, pembuangan, legislasi, dan plastik. Lisensi CC BY 4.0, aman dipakai di aplikasi dengan atribusi.",
+      "en": "Cross-country database covering 217 countries and 262 cities, from waste generation and composition to collection, treatment, disposal, legislation, and plastics. Licensed CC BY 4.0, safe to use in the app with attribution."
+    },
+    "license": {
+      "id": "CC BY 4.0",
+      "en": "CC BY 4.0"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Dataset",
+          "en": "Dataset"
+        },
+        "url": "https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database"
+      },
+      {
+        "label": {
+          "id": "Halaman publikasi",
+          "en": "Publication page"
+        },
+        "url": "https://www.worldbank.org/en/publication/what-a-waste"
+      }
+    ]
+  },
+  {
+    "id": "unep-gwmo-2024",
+    "scope": "international",
+    "year": "2024",
+    "name": {
+      "id": "UNEP — Global Waste Management Outlook 2024",
+      "en": "UNEP — Global Waste Management Outlook 2024"
+    },
+    "publisher": {
+      "id": "UNEP & ISWA",
+      "en": "UNEP & ISWA"
+    },
+    "summary": {
+      "id": "Laporan resmi UNEP bersama ISWA, dengan Data Platform tersendiri untuk menelusuri data di balik laporan.",
+      "en": "Official UNEP report with ISWA, with a dedicated Data Platform for exploring the data behind the report."
+    },
+    "license": {
+      "id": "Laporan resmi UNEP & ISWA",
+      "en": "Official UNEP & ISWA report"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Laporan",
+          "en": "Report"
+        },
+        "url": "https://www.unep.org/resources/global-waste-management-outlook-2024"
+      }
+    ]
+  },
+  {
+    "id": "eu-sorting-label",
+    "scope": "international",
+    "year": "2026",
+    "name": {
+      "id": "Uni Eropa — label pemilahan harmonis",
+      "en": "European Union — harmonised sorting labels"
+    },
+    "publisher": {
+      "id": "European Commission / Joint Research Centre",
+      "en": "European Commission / Joint Research Centre"
+    },
+    "summary": {
+      "id": "Usulan teknis label dari Joint Research Centre terbit Januari 2026. Relevan untuk desain kategori dan ikon pemilahan di aplikasi.",
+      "en": "Technical label proposal from the Joint Research Centre published in January 2026. Relevant for the app's category and sorting icon design."
+    },
+    "note": {
+      "id": "Label wajib berlaku paling cepat 12 Agustus 2028; tanggalnya kemungkinan bergeser karena aturan pelaksana terlambat.",
+      "en": "Mandatory labels apply no earlier than 12 August 2028; the date may shift because implementing rules are delayed."
+    },
+    "license": {
+      "id": "Publikasi resmi Uni Eropa",
+      "en": "Official European Union publication"
+    },
+    "links": [
+      {
+        "label": {
+          "id": "Green Forum",
+          "en": "Green Forum"
+        },
+        "url": "https://green-forum.ec.europa.eu/green-business/packaging-and-packaging-waste-regulation-implementation_en?prefLang=da"
+      },
+      {
+        "label": {
+          "id": "Circular Economy Platform",
+          "en": "Circular Economy Platform"
+        },
+        "url": "https://circulareconomy.europa.eu/platform/fr/node/9575"
+      }
+    ]
+  }
+]
